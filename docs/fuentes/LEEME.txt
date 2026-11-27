@@ -1,0 +1,10 @@
+Letras alojadas en la propia web (sin llamadas a Google Fonts).
+
+Spectral (300, 300 cursiva, 400, 400 cursiva, 600)
+  Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)
+Jost (400, 500)
+  Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
+
+Las dos se distribuyen con la licencia SIL Open Font License 1.1 (http://scripts.sil.org/OFL),
+que permite usarlas, alojarlas y redistribuirlas. Archivos tomados de los paquetes
+@fontsource/spectral y @fontsource/jost (subconjunto latino, suficiente para castellano y gallego).

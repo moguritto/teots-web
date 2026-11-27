@@ -6,6 +6,15 @@ Copia **calcada** de teots.org (26/10/2026): la web original de WordPress guarda
 - La web está en **`docs/`**. Cada página es un `index.html` dentro de una carpeta con el nombre de su dirección (`docs/index.html` es la portada).
 - Estilos, letras, fotos y vídeos están en `docs/wp-content/` y `docs/wp-includes/`, como en WordPress. No hace falta tocarlos.
 
+## Portada nueva (noviembre de 2026)
+
+`docs/index.html` ya no sale de WordPress: está hecha a mano. **No la regeneres con `scripts/calcada/build.py`**, porque la pisaría.
+
+- `docs/alba.css`: el diseño (colores, letras y piezas). Su cabecera explica cómo montar otra página con el mismo estilo.
+- `docs/alba.js`: cabecera y menú. `docs/ala.js`: el ala de libélula de la portada.
+- `docs/fuentes/`: letras alojadas en la web (Spectral y Jost, licencia OFL). `docs/img/`: fotos optimizadas e imagen para compartir.
+- La portada anterior sigue en el historial de Git. El resto de páginas siguen siendo la copia calcada.
+
 ## Cambiar un texto (lo más fácil)
 
 Abre el **editor visual**: https://teots.org/editor/ — sirve para las cinco webs (Espacio TEOTS, TEOTS, APDER, Iani Village y TEOTS AI). Pincha un texto, una foto o un enlace en la página, cámbialo y pulsa **Publicar**. La primera vez en cada dispositivo pide conectar con GitHub (los pasos están en el propio editor).
