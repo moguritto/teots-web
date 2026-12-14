@@ -14,6 +14,10 @@ const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
   '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff2': 'font/woff2',
   '.woff': 'font/woff', '.ttf': 'font/ttf', '.mp4': 'video/mp4', '.gif': 'image/gif', '.json': 'application/json' };
 
+// Fallos que no son de la web: el complemento de YouTube de /recursos/videos/ busca una imagen de
+// repuesto cuando no puede cargar las miniaturas de i.ytimg.com (pasa si el equipo no tiene salida a YouTube).
+const IGNORAR = [/recursos\/videos\/.*(undefinedmedia|reading 'replace')/];
+
 const servidor = http.createServer((q, r) => {
   let p = path.join(RAIZ, decodeURIComponent(q.url.split('?')[0]));
   if (!p.startsWith(RAIZ)) { r.writeHead(403); return r.end(); }
@@ -44,7 +48,7 @@ const servidor = http.createServer((q, r) => {
     await ctx.close();
   }
   await navegador.close(); servidor.close();
-  const unicos = [...new Set(fallos)];
+  const unicos = [...new Set(fallos)].filter(f => !IGNORAR.some(re => re.test(f)));
   unicos.forEach(f => console.log('ERROR ', f));
   console.log(`\n${PAGINAS.length} páginas × 2 tamaños · ${unicos.length} errores`);
   process.exit(unicos.length ? 1 : 0);
