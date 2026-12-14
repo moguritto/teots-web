@@ -210,7 +210,7 @@ META = {}  # ruta -> (título, descripción); se redefine en cfg_*.py
 
 def aplicar_meta(html, dest):
     """Título y descripción propios para la página (y sus copias en Open Graph y Twitter)."""
-    html = html.replace('​"', '"')
+    html = re.sub(r'<meta [^>]*content="[^"]*\u200b[^>]*>', lambda m: m.group(0).replace('\u200b', ''), html)  # espacio invisible
     titulo, desc = META.get(dest, (None, None))
     if titulo:
         html = re.sub(r'<title>[^<]*</title>', '<title>' + titulo + '</title>', html, count=1)
