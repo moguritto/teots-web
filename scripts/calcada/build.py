@@ -219,6 +219,21 @@ def aplicar_meta(html, dest):
         html = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*', lambda m: m.group(1) + desc, html)
     return html
 
+CARGA_DIFERIDA = {}  # ruta o "*" -> patrones de src; se redefine en cfg_*.py
+
+def carga_diferida(html, dest):
+    """loading="lazy" en las imágenes de CARGA_DIFERIDA que no lo llevan (todas quedan fuera de la primera pantalla)."""
+    pats = CARGA_DIFERIDA.get("*", []) + CARGA_DIFERIDA.get(dest, [])
+    if not pats:
+        return html
+    def img(m):
+        t = m.group(0)
+        src = re.search(r'\bsrc="([^"]*)"', t)
+        if 'loading=' in t or not src or not any(re.search(p, src.group(1)) for p in pats):
+            return t
+        return '<img loading="lazy"' + t[4:]
+    return re.sub(r'<img\b[^>]*>', img, html)
+
 def rewrite_html(html, dest, src_page):
     rp = rel_prefix(dest)
     rpe = rp.replace("/", "\\/")
@@ -256,6 +271,7 @@ def rewrite_html(html, dest, src_page):
     html = re.sub(r'(<meta property="og:url" content=")([^"]*)(")', lambda m: m.group(1) + f"https://{DOMAIN}/" + dest + m.group(3), html)
     html = absolutizar_seo(html)
     html = aplicar_meta(html, dest)
+    html = carga_diferida(html, dest)
     return html
 
 def css_deps_and_rewrite(path_rel):

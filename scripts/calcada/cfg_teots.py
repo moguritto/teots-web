@@ -37,3 +37,10 @@ META = {
 }
 # Errata en un enlace de descarga del eneatipo 5
 SUBS += [(r'https://drive\.google\.Acom/', 'https://drive.google.com/')]
+
+# Imágenes que siempre quedan por debajo de la primera pantalla: carga diferida (ruta "*" = todas)
+CARGA_DIFERIDA = {
+    "*": [r"output-onlinepngtools-5-300x92\.png", r"Retiro_CasaDeTerra-543x367-1\.png", r"i\.ytimg\.com/vi/"],
+    "recursos/": [r"BannerVideos_1280x504-768x302\.jpg"],
+    "psicologia/": [r"Mannu-Perfil_02\.png"],
+}
