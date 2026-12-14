@@ -22,3 +22,27 @@
     });
   }
 })();
+
+/* Vídeos: al pulsar una carátula (a[data-video]) se cambia por el reproductor
+   de YouTube sin cookies. Sin JavaScript, el enlace abre el vídeo en YouTube. */
+(function () {
+  'use strict';
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-video]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    var caja = a.querySelector('.cuadro');
+    if (!caja) return;
+    e.preventDefault();
+    var nombre = a.querySelector('.nombre');
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(a.getAttribute('data-video')) + '?autoplay=1&rel=0';
+    f.title = nombre ? nombre.textContent.trim() : 'Vídeo';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    caja.textContent = '';
+    caja.appendChild(f);
+    caja.classList.add('suena');
+    a.removeAttribute('href');
+    a.removeAttribute('data-video');
+  });
+})();
