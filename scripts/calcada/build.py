@@ -135,6 +135,13 @@ def fix_lang_and_blank(html):
         return tag[:2] + ' rel="noopener"' + tag[2:]
     return re.sub(r'<a\b[^>]*>', rel, html, flags=re.I | re.S)
 
+def fix_skip_link(html):
+    """Enlace para saltar al contenido: en español y con destino (id="content") aunque la página no tenga <main>."""
+    html = html.replace('href="#content">Skip to content</a>', 'href="#content">Saltar al contenido</a>')
+    if 'href="#content"' in html and not re.search(r'\bid="content"', html):
+        html = html.replace('<div data-elementor-type="wp-page"', '<div id="content" data-elementor-type="wp-page"', 1)
+    return html
+
 def clean_html(html):
     # quitar scripts de seguimiento (PixelYourSite, Google)
     def drop_script(m):
@@ -158,6 +165,7 @@ def clean_html(html):
     for a, b in SUBS:
         html = re.sub(a, b, html, flags=re.S)
     html = fix_lang_and_blank(html)
+    html = fix_skip_link(html)
     return html
 
 def rewrite_html(html, dest, src_page):
