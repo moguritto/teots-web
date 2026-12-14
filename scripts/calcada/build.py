@@ -166,6 +166,17 @@ def traducir_restos(html):
         html = html.replace(a, b)
     return html
 
+def quitar_css_sobrante(html):
+    """La hoja del feed de Instagram iba dos veces en todas las páginas; se deja una y solo donde hay feed."""
+    links = re.findall(r"<link rel='stylesheet' id='sbi_?styles-css'[^>]*>\n?", html)
+    if not links:
+        return html
+    usa = 'id="sb_instagram' in html or 'id="sbi_' in html
+    for i, l in enumerate(links):
+        if not usa or i > 0:
+            html = html.replace(l, '', 1)
+    return html
+
 def clean_html(html):
     # quitar scripts de seguimiento (PixelYourSite, Google)
     def drop_script(m):
@@ -191,6 +202,7 @@ def clean_html(html):
     html = fix_lang_and_blank(html)
     html = fix_skip_link(html)
     html = traducir_restos(html)
+    html = quitar_css_sobrante(html)
     return html
 
 def absolutizar_seo(html):
