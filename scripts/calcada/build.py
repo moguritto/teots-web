@@ -144,7 +144,7 @@ def fix_skip_link(html):
 
 TRADUCCIONES = [
     ('>Videos<', '>Vídeos<'), ('>VIDEOS</span>', '>VÍDEOS</span>'),
-    ('<title>Videos |', '<title>Vídeos |'), ('content="Videos', 'content="Vídeos'),
+    ('<title>Videos |', '<title>Vídeos |'), ('ALL RIGHTS RESERVED', 'TODOS LOS DERECHOS RESERVADOS'), ('content="Videos', 'content="Vídeos'),
     ('aria-label="Menu Toggle"', 'aria-label="Abrir o cerrar el menú"'),
     ('elementor-screen-only">Menu<', 'elementor-screen-only">Menú<'),
     ('elementor-screen-only">Phone<', 'elementor-screen-only">Teléfono<'),
