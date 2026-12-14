@@ -1,0 +1,102 @@
+# Web de teots.org
+
+Web pública de **Teots, The Essence of the Soul** ([teots.org](https://teots.org/)). Es una web estática:
+HTML, CSS, JavaScript e imágenes, sin base de datos ni servidor propio.
+
+- La portada (`docs/index.html`) está hecha a mano con el sistema de diseño «alba».
+- El resto de páginas es una **copia calcada** de la antigua web de WordPress (26/10/2026), guardada
+  con el plugin Simply Static. Se ve igual que la original en ordenador y en móvil.
+- Dirección de prueba: https://moguritto.github.io/teots-web/
+
+## Verla en local
+
+No hace falta instalar nada salvo Python 3 (viene con macOS):
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+y abre http://127.0.0.1:8000/ en el navegador. Para pararlo, `Ctrl+C`.
+
+## Pruebas
+
+Desde la raíz del repositorio:
+
+```bash
+python3 pruebas/comprobar_html.py      # sin dependencias
+node pruebas/navegador.cjs             # necesita Node.js y Playwright
+```
+
+- `comprobar_html.py` revisa todas las páginas de `docs/`: `<!doctype>`, `lang="es"`, `<title>`, que los
+  enlaces, imágenes, scripts y estilos internos existen, anclas, `rel="noopener"` en enlaces que abren
+  pestaña nueva, `alt` en imágenes, JSON válidos y `console.log` olvidados. Los avisos no hacen fallar.
+- `navegador.cjs` abre las páginas principales en Chromium (ordenador y móvil) con un servidor local en
+  el puerto 8098 y falla si hay errores de JavaScript o archivos internos que no cargan. Con una carpeta
+  como argumento (`node pruebas/navegador.cjs capturas`) guarda capturas de página completa.
+  Para instalar Playwright la primera vez: `npm install --no-save playwright && npx playwright install chromium`.
+
+Las dos devuelven un código de error si algo falla, así que sirven para comprobar antes de publicar.
+
+## Cambiar un texto
+
+**Lo más fácil: el editor visual.** Abre https://teots.org/editor/ (sirve para las cinco webs: Espacio
+Teots, Teots, APDER, Iani Village y Teots AI). Pincha un texto, una foto o un enlace en la página,
+cámbialo y pulsa **Publicar**. La primera vez en cada dispositivo pide conectar con GitHub (los pasos
+están en el propio editor).
+
+**A mano en GitHub:**
+
+1. Entra en https://github.com/moguritto/teots-web y abre `docs/`.
+2. Abre la página (por ejemplo `docs/index.html`) y pulsa el lápiz (**Edit this file**, «editar este archivo»).
+3. Busca el texto (Ctrl+F) y cámbialo. Toca solo el texto entre `>` y `<`.
+4. Pulsa **Commit changes…** («confirmar cambios») y otra vez **Commit changes**. En uno o dos minutos
+   está en la web.
+
+## Despliegue
+
+GitHub Pages publica la carpeta `docs/` de la rama `main` tal cual, sin compilar nada. El dominio
+`teots.org` está en `docs/CNAME` y `docs/.nojekyll` evita que GitHub procese los archivos. Cada cambio en
+`main` se publica solo en uno o dos minutos.
+
+## Portada «alba» (noviembre de 2026)
+
+`docs/index.html` no sale de WordPress. **No la regeneres con `scripts/calcada/build.py`**, porque la pisaría.
+
+- `docs/alba.css`: el diseño (colores, letras y piezas). Su cabecera explica cómo montar otra página con
+  el mismo estilo; la página de error `docs/404.html` ya lo usa.
+- `docs/alba.js`: cabecera y menú. `docs/ala.js`: el ala de libélula de la portada.
+- `docs/fuentes/`: letras alojadas en la web (Spectral y Jost, licencia OFL).
+- `docs/img/`: fotos optimizadas e imagen para compartir.
+
+## Regenerar la copia calcada (solo para quien mantenga la web)
+
+```bash
+python3 scripts/calcada/build.py <carpeta-del-zip> docs scripts/calcada/extra.txt scripts/calcada/cfg_teots.py
+python3 scripts/calcada/accesibilidad.py docs
+```
+
+- `build.py` + `cfg_teots.py`: generan `docs/` desde el ZIP de Simply Static (direcciones relativas, sin
+  rastreadores, formularios y widgets que necesitan servidor cambiados por WhatsApp/correo,
+  redirecciones desde direcciones antiguas, `lang="es"`, `rel="noopener"` y textos sueltos en inglés
+  traducidos).
+- `accesibilidad.py`: da nombre a los enlaces de imagen, tarjetas y vídeos incrustados.
+- `extra.txt`: archivos que Elementor carga a demanda. `test.cjs`: comprobación antigua con Playwright.
+
+## Estructura
+
+```
+docs/                 la web publicada
+  index.html          portada (a mano)
+  404.html            página de error (a mano, estilo alba)
+  alba.css, alba.js, ala.js, fuentes/, img/
+  <página>/index.html páginas de la copia calcada (y redirecciones de direcciones antiguas)
+  wp-content/, wp-includes/   estilos, scripts, fotos y vídeos de WordPress
+  editor/index.html   editor visual (una sola página, no indexada)
+pruebas/              pruebas automáticas (ver arriba)
+scripts/calcada/      generador de la copia calcada
+servidor-editor/      servidor del editor (Cloudflare Worker): propuestas de personas sin GitHub
+_OLD/                 archivos retirados, guardados sin borrar (ver _OLD/LEEME.md)
+```
+
+El editor publica con la API de GitHub usando el código de acceso que se guarda en el navegador de quien
+edita. `servidor-editor/` se instala con `instalar.command` (en macOS) y no forma parte de la web publicada.
