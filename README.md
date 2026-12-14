@@ -27,12 +27,20 @@ python3 pruebas/comprobar_html.py      # sin dependencias
 node pruebas/navegador.cjs             # necesita Node.js y Playwright
 ```
 
-- `comprobar_html.py` revisa todas las páginas de `docs/`: `<!doctype>`, `lang="es"`, `<title>`, que los
-  enlaces, imágenes, scripts y estilos internos existen, anclas, `rel="noopener"` en enlaces que abren
-  pestaña nueva, `alt` en imágenes, JSON válidos y `console.log` olvidados. Los avisos no hacen fallar.
-- `navegador.cjs` abre las páginas principales en Chromium (ordenador y móvil) con un servidor local en
-  el puerto 8098 y falla si hay errores de JavaScript o archivos internos que no cargan. Con una carpeta
-  como argumento (`node pruebas/navegador.cjs capturas`) guarda capturas de página completa.
+- `comprobar_html.py` revisa todas las páginas de `docs/`:
+  - **Básico:** `<!doctype>`, `lang="es"`, `<title>`, que existen los enlaces, imágenes, scripts y estilos
+    internos, anclas, `rel="noopener"` en enlaces que abren pestaña nueva, `alt` en imágenes, JSON válidos
+    y `console.log` olvidados.
+  - **SEO:** títulos y descripciones únicos, `canonical` y `og:image` con dirección completa (y que la
+    imagen existe), datos estructurados (JSON-LD) válidos, y `sitemap.xml` y `robots.txt` coherentes con
+    las páginas.
+  - **Restos de spam o inyección:** scripts o iframes de dominios no previstos, enlaces externos en
+    bloques ocultos, redirecciones a otros sitios y direcciones mal escritas.
+  - Los avisos no hacen fallar.
+- `navegador.cjs` abre las páginas principales en Chromium a 360 px (móvil), 768 px (tableta) y 1280 px
+  (ordenador), con un servidor local en el puerto 8098. Falla si hay errores de JavaScript, archivos
+  internos que no cargan o páginas que se salen por los lados. Con una carpeta como argumento
+  (`node pruebas/navegador.cjs capturas`) guarda capturas de página completa.
   Para instalar Playwright la primera vez: `npm install --no-save playwright && npx playwright install chromium`.
 
 Las dos devuelven un código de error si algo falla, así que sirven para comprobar antes de publicar.
@@ -80,6 +88,11 @@ python3 scripts/calcada/accesibilidad.py docs
   redirecciones desde direcciones antiguas, `lang="es"`, `rel="noopener"` y textos sueltos en inglés
   traducidos).
 - `accesibilidad.py`: da nombre a los enlaces de imagen, tarjetas y vídeos incrustados.
+- En `cfg_teots.py` están también:
+  - `META`: títulos y descripciones propios.
+  - `CARGA_DIFERIDA`: imágenes que van con `loading="lazy"`.
+  - `CSS_EXTRA`: ajustes de CSS por página.
+  - Las correcciones de erratas en `SUBS`.
 - `extra.txt`: archivos que Elementor carga a demanda. `test.cjs`: comprobación antigua con Playwright.
 
 ## Estructura
