@@ -144,7 +144,7 @@ def fix_skip_link(html):
 
 TRADUCCIONES = [
     ('>Videos<', '>Vídeos<'), ('>VIDEOS</span>', '>VÍDEOS</span>'),
-    ('<title>Videos |', '<title>Vídeos |'), ('ALL RIGHTS RESERVED', 'TODOS LOS DERECHOS RESERVADOS'), ('content="Videos', 'content="Vídeos'),
+    ('<title>Videos |', '<title>Vídeos |'), ('ALL RIGHTS RESERVED', 'TODOS LOS DERECHOS RESERVADOS'), ('The Essence Of The Soul', 'The Essence of the Soul'), ('content="Videos', 'content="Vídeos'),
     ('output-onlinepngtools-5.png" class="attachment-medium_large size-medium_large wp-image-4508" alt=""', 'output-onlinepngtools-5.png" class="attachment-medium_large size-medium_large wp-image-4508" alt="Teots, The Essence of the Soul"'),
     ('output-onlinepngtools-5.png" class="attachment-large size-large wp-image-4508" alt=""', 'output-onlinepngtools-5.png" class="attachment-large size-large wp-image-4508" alt="Teots, The Essence of the Soul"'),
     ('google-reviews-300x188.png" class="attachment-medium size-medium wp-image-9487" alt=""', 'google-reviews-300x188.png" class="attachment-medium size-medium wp-image-9487" alt="Opiniones en Google"'),
@@ -193,6 +193,32 @@ def clean_html(html):
     html = traducir_restos(html)
     return html
 
+def absolutizar_seo(html):
+    """Open Graph, Twitter y datos estructurados necesitan direcciones completas (https://dominio/...)."""
+    base = f"https://{DOMAIN}/"
+    html = re.sub(r'(<meta (?:property|name)="(?:og:image(?::secure_url)?|twitter:image|msapplication-TileImage)" content=")(?:\.\./|\./)*(wp-content/[^"]*")',
+                  lambda m: m.group(1) + base + m.group(2), html)
+    def ld(m):
+        j = m.group(2)
+        j = re.sub(r'":"(?:\.\./|\./)+(wp-content/)', lambda x: '":"' + base + x.group(1), j)
+        j = re.sub(r'"(url|@id)":"/(?!/)', lambda x: '"' + x.group(1) + '":"' + base, j)
+        j = j.replace('"inLanguage":"en-US"', '"inLanguage":"es"').replace('"url":"' + base + 'es/"', '"url":"' + base + '"')
+        return m.group(1) + j + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json"[^>]*>)(.*?)(</script>)', ld, html, flags=re.S)
+
+META = {}  # ruta -> (título, descripción); se redefine en cfg_*.py
+
+def aplicar_meta(html, dest):
+    """Título y descripción propios para la página (y sus copias en Open Graph y Twitter)."""
+    html = html.replace('​"', '"')
+    titulo, desc = META.get(dest, (None, None))
+    if titulo:
+        html = re.sub(r'<title>[^<]*</title>', '<title>' + titulo + '</title>', html, count=1)
+        html = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*', lambda m: m.group(1) + titulo, html)
+    if desc:
+        html = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*', lambda m: m.group(1) + desc, html)
+    return html
+
 def rewrite_html(html, dest, src_page):
     rp = rel_prefix(dest)
     rpe = rp.replace("/", "\\/")
@@ -228,6 +254,8 @@ def rewrite_html(html, dest, src_page):
     # canonical/og a dominio final
     html = re.sub(r'(<link rel="canonical" href=")([^"]*)(")', lambda m: m.group(1) + f"https://{DOMAIN}/" + dest + m.group(3), html)
     html = re.sub(r'(<meta property="og:url" content=")([^"]*)(")', lambda m: m.group(1) + f"https://{DOMAIN}/" + dest + m.group(3), html)
+    html = absolutizar_seo(html)
+    html = aplicar_meta(html, dest)
     return html
 
 def css_deps_and_rewrite(path_rel):

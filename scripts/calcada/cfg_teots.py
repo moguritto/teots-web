@@ -17,3 +17,21 @@ LIVE_JSON = "/mnt/user-data/uploads/Downloads/teots_html_vivo.json"
 SUBS += [(r'href="\+?(?:34)?(\d{9})"', r'href="tel:+34\1"')]
 # Simply Static guardó estas imágenes sin el guion final del nombre
 SUBS += [(r'(DALL·E-2024-05-14-[^"\'()\s]*?)-\.webp', r'\1.webp')]
+
+# Títulos y descripciones propios (SEO): ruta -> (título o None, descripción o None)
+META = {
+    "crisalida-patrones/": ("Crisálida: patrones heredados | Teots | The Essence of the Soul", None),
+    "crisalida-rabia/": ("Crisálida: reconocer y sentir la rabia | Teots | The Essence of the Soul", None),
+    "inicio-3/politica-de-privacidad/": (None, "Política de privacidad de Teots: qué datos tratamos cuando nos escribes por WhatsApp, Telegram o correo, para qué y cómo ejercer tus derechos."),
+    "inicio-3/aviso-legal/": (None, "Aviso legal de teots.org: datos del titular, condiciones de uso del sitio web, responsabilidad y propiedad intelectual."),
+    "recursos/videos/": (None, "Videoteca de Teots: meditación, Claudio Naranjo, Eckhart Tolle, Alan Watts y otras charlas para el crecimiento personal y la consciencia."),
+    "recursos/libros/": (None, "Libros recomendados por Teots: Eckhart Tolle, Carl Rogers, Bessel van der Kolk, Thich Nhat Hanh, Lao Tzu y otras lecturas para crecer en consciencia."),
+    "recursos/peliculas/": (None, "Películas recomendadas por Teots para crecer en consciencia: Soul, Lucky, La cabaña, Violines en el cielo, El guerrero pacífico y más."),
+    "recursos/documentales/": (None, "Documentales recomendados por Teots: La sabiduría del trauma, Niño divino, Voces de la tierra, Crazywise y otros."),
+    "sobre-mi/": (None, "Manuel Lameiro, psicólogo de Teots: su camino, su formación en psicología humanista y transpersonal y su práctica de meditación."),
+    "contacto/": (None, "Contacto de Teots: WhatsApp y teléfono 644 63 26 63, correo, direcciones en Lugo y A Coruña, horarios y precios de las sesiones, también online."),
+    "descarga-psico-corporal/": (None, "Talleres de descarga psico-corporal en Teots: identificar, comprender y liberar las emociones a través del cuerpo, con meditación e integración grupal."),
+    "expresion-corporal/": (None, "Expresión corporal en Teots: clases de movimiento y danza para escuchar el cuerpo y expresar lo que no decimos con palabras."),
+    "meditacion/": (None, "Meditación en Teots: sesiones grupales e individuales de respiración y meditación (Vipassana, Anapana, Metta, Hara) para encontrar calma y presencia."),
+    "yoga/": (None, "Yoga en Teots: clases de Hatha yoga individuales o en grupo, presenciales u online, para equilibrar cuerpo, mente y emoción."),
+}
