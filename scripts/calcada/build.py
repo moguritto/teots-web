@@ -145,6 +145,10 @@ def fix_skip_link(html):
 TRADUCCIONES = [
     ('>Videos<', '>Vídeos<'), ('>VIDEOS</span>', '>VÍDEOS</span>'),
     ('<title>Videos |', '<title>Vídeos |'), ('ALL RIGHTS RESERVED', 'TODOS LOS DERECHOS RESERVADOS'), ('content="Videos', 'content="Vídeos'),
+    ('output-onlinepngtools-5.png" class="attachment-medium_large size-medium_large wp-image-4508" alt=""', 'output-onlinepngtools-5.png" class="attachment-medium_large size-medium_large wp-image-4508" alt="Teots, The Essence of the Soul"'),
+    ('output-onlinepngtools-5.png" class="attachment-large size-large wp-image-4508" alt=""', 'output-onlinepngtools-5.png" class="attachment-large size-large wp-image-4508" alt="Teots, The Essence of the Soul"'),
+    ('google-reviews-300x188.png" class="attachment-medium size-medium wp-image-9487" alt=""', 'google-reviews-300x188.png" class="attachment-medium size-medium wp-image-9487" alt="Opiniones en Google"'),
+    ('<a href="https://elarbolsuizo.com/politica-de-cookies/" target="_blank" rel="noopener"><br /></a>', '<br />'),
     ('aria-label="Menu Toggle"', 'aria-label="Abrir o cerrar el menú"'),
     ('elementor-screen-only">Menu<', 'elementor-screen-only">Menú<'),
     ('elementor-screen-only">Phone<', 'elementor-screen-only">Teléfono<'),
