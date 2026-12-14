@@ -44,3 +44,9 @@ CARGA_DIFERIDA = {
     "recursos/": [r"BannerVideos_1280x504-768x302\.jpg"],
     "psicologia/": [r"Mannu-Perfil_02\.png"],
 }
+
+# Ajustes de CSS para páginas concretas: (texto que debe tener la página, CSS)
+CSS_EXTRA = [
+    # El botón «REGRESAR» de los eneatipos late (pulse) y, a ancho completo, se salía por la derecha en tableta.
+    ("elementor-element-38fd51f", ".elementor-widget-wrap:has(> .elementor-element-38fd51f){overflow-x:clip}"),
+]

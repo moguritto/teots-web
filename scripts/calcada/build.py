@@ -177,6 +177,15 @@ def quitar_css_sobrante(html):
             html = html.replace(l, '', 1)
     return html
 
+CSS_EXTRA = []  # (texto que debe tener la página, CSS); se redefine en cfg_*.py
+
+def css_extra(html):
+    """Añade en <head> los ajustes de CSS de CSS_EXTRA que tocan a esta página."""
+    reglas = [css for marca, css in CSS_EXTRA if marca in html and css not in html]
+    if not reglas:
+        return html
+    return html.replace('</head>', '<style id="teots-ajustes">' + ''.join(reglas) + '</style>\n</head>', 1)
+
 def clean_html(html):
     # quitar scripts de seguimiento (PixelYourSite, Google)
     def drop_script(m):
@@ -203,6 +212,7 @@ def clean_html(html):
     html = fix_skip_link(html)
     html = traducir_restos(html)
     html = quitar_css_sobrante(html)
+    html = css_extra(html)
     return html
 
 def absolutizar_seo(html):
