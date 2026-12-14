@@ -120,6 +120,52 @@ def replace_eventon(html):
         html = replace_widget(html, cls, new)
     return html
 
+def fix_lang_and_blank(html):
+    """Idioma del documento en español y rel="noopener" en los enlaces que abren pestaña nueva."""
+    html = re.sub(r'<html lang="en-US"', '<html lang="es"', html, count=1)
+    def rel(m):
+        tag = m.group(0)
+        if not re.search(r'\btarget=["\']_blank["\']', tag, re.I):
+            return tag
+        r = re.search(r'\brel=(["\'])(.*?)\1', tag, re.I | re.S)
+        if r:
+            if re.search(r'\bnoopener\b|\bnoreferrer\b', r.group(2), re.I):
+                return tag
+            return tag[:r.start(2)] + (r.group(2) + ' noopener').strip() + tag[r.end(2):]
+        return tag[:2] + ' rel="noopener"' + tag[2:]
+    return re.sub(r'<a\b[^>]*>', rel, html, flags=re.I | re.S)
+
+def fix_skip_link(html):
+    """Enlace para saltar al contenido: en español y con destino (id="content") aunque la página no tenga <main>."""
+    html = html.replace('href="#content">Skip to content</a>', 'href="#content">Saltar al contenido</a>')
+    if 'href="#content"' in html and not re.search(r'\bid="content"', html):
+        html = html.replace('<div data-elementor-type="wp-page"', '<div id="content" data-elementor-type="wp-page"', 1)
+    return html
+
+TRADUCCIONES = [
+    ('>Videos<', '>Vídeos<'), ('>VIDEOS</span>', '>VÍDEOS</span>'),
+    ('<title>Videos |', '<title>Vídeos |'), ('ALL RIGHTS RESERVED', 'TODOS LOS DERECHOS RESERVADOS'), ('content="Videos', 'content="Vídeos'),
+    ('output-onlinepngtools-5.png" class="attachment-medium_large size-medium_large wp-image-4508" alt=""', 'output-onlinepngtools-5.png" class="attachment-medium_large size-medium_large wp-image-4508" alt="Teots, The Essence of the Soul"'),
+    ('output-onlinepngtools-5.png" class="attachment-large size-large wp-image-4508" alt=""', 'output-onlinepngtools-5.png" class="attachment-large size-large wp-image-4508" alt="Teots, The Essence of the Soul"'),
+    ('google-reviews-300x188.png" class="attachment-medium size-medium wp-image-9487" alt=""', 'google-reviews-300x188.png" class="attachment-medium size-medium wp-image-9487" alt="Opiniones en Google"'),
+    ('<a href="https://elarbolsuizo.com/politica-de-cookies/" target="_blank" rel="noopener"><br /></a>', '<br />'),
+    ('aria-label="Menu Toggle"', 'aria-label="Abrir o cerrar el menú"'),
+    ('elementor-screen-only">Menu<', 'elementor-screen-only">Menú<'),
+    ('elementor-screen-only">Phone<', 'elementor-screen-only">Teléfono<'),
+    ('elementor-screen-only">Whatsapp<', 'elementor-screen-only">WhatsApp<'),
+    ('elementor-screen-only">Youtube<', 'elementor-screen-only">YouTube<'),
+    ('elementor-screen-only">Facebook-f<', 'elementor-screen-only">Facebook<'),
+    ('elementor-screen-only">Telegram-plane<', 'elementor-screen-only">Telegram<'),
+    ('"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselWrapperAriaLabel":"Carousel | Horizontal scrolling: Arrow Left & Right","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"',
+     '"shareOnFacebook":"Compartir en Facebook","shareOnTwitter":"Compartir en Twitter","pinIt":"Guardar en Pinterest","download":"Descargar","downloadImage":"Descargar imagen","fullscreen":"Pantalla completa","zoom":"Ampliar","share":"Compartir","playVideo":"Reproducir vídeo","previous":"Anterior","next":"Siguiente","close":"Cerrar","a11yCarouselWrapperAriaLabel":"Carrusel | Desplazamiento horizontal: flechas izquierda y derecha","a11yCarouselPrevSlideMessage":"Diapositiva anterior","a11yCarouselNextSlideMessage":"Diapositiva siguiente","a11yCarouselFirstSlideMessage":"Esta es la primera diapositiva","a11yCarouselLastSlideMessage":"Esta es la última diapositiva","a11yCarouselPaginationBulletMessage":"Ir a la diapositiva"'),
+]
+
+def traducir_restos(html):
+    """Textos de WordPress/Elementor que quedaron en inglés (menú, lectores de pantalla, carrusel)."""
+    for a, b in TRADUCCIONES:
+        html = html.replace(a, b)
+    return html
+
 def clean_html(html):
     # quitar scripts de seguimiento (PixelYourSite, Google)
     def drop_script(m):
@@ -142,6 +188,9 @@ def clean_html(html):
     html = re.sub(r"<link\b[^>]*(?:insta-gallery|youtube-feed-pro/css/(?:https|/|\.\./))[^>]*>", "", html, flags=re.I)
     for a, b in SUBS:
         html = re.sub(a, b, html, flags=re.S)
+    html = fix_lang_and_blank(html)
+    html = fix_skip_link(html)
+    html = traducir_restos(html)
     return html
 
 def rewrite_html(html, dest, src_page):
