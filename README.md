@@ -74,6 +74,8 @@ GitHub Pages publica la carpeta `docs/` de la rama `main` tal cual, sin compilar
   el mismo estilo; la página de error `docs/404.html` ya lo usa.
 - `docs/alba.js`: cabecera y menú. `docs/ala.js`: el ala de libélula de la portada.
 - `docs/fuentes/`: letras alojadas en la web (Spectral y Jost, licencia OFL).
+- `docs/fuentes/google/`: Nunito Sans y Poppins para las páginas calcadas, también alojadas aquí (licencia OFL,
+  de Fontsource) para no pedir nada a Google.
 - `docs/img/`: fotos optimizadas e imagen para compartir.
 
 ## Regenerar la copia calcada (solo para quien mantenga la web)
