@@ -7,6 +7,11 @@ EVENTON_STATIC, SUBS (lista de (regex, sustitución)) y OLD_REDIRECTS_DIR.
 import os, re, sys, shutil, json
 from urllib.parse import unquote
 
+# Propuestas opcionales (una por archivo en propuestas/; ver propuestas/__init__.py)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from propuestas import cargar as cargar_propuestas  # noqa: E402
+PROPUESTAS = cargar_propuestas()
+
 SRC, OUT = sys.argv[1], sys.argv[2]
 EXTRA = set(open(sys.argv[3]).read().split()) if len(sys.argv) > 3 and os.path.exists(sys.argv[3]) else set()
 
@@ -294,6 +299,8 @@ def rewrite_html(html, dest, src_page):
     html = absolutizar_seo(html)
     html = aplicar_meta(html, dest)
     html = carga_diferida(html, dest)
+    for propuesta in PROPUESTAS:
+        html = propuesta.aplicar(html, dest, rp)
     return html
 
 def css_deps_and_rewrite(path_rel):
@@ -392,6 +399,9 @@ while todo:
     else:
         shutil.copy2(sp, op)
 
+for propuesta in PROPUESTAS:
+    if hasattr(propuesta, "preparar"):
+        propuesta.preparar(OUT)
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nAllow: /\nSitemap: https://{DOMAIN}/sitemap.xml\n".format(DOMAIN=DOMAIN))
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
