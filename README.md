@@ -97,6 +97,17 @@ python3 scripts/calcada/accesibilidad.py docs
   - Las correcciones de erratas en `SUBS`.
 - `extra.txt`: archivos que Elementor carga a demanda. `test.cjs`: comprobación antigua con Playwright.
 
+## Propuestas opcionales
+
+`scripts/calcada/propuestas/` guarda cambios que se pueden quedar o no, uno por archivo (`p1_…`, `p2_…`).
+Para descartar uno, se mueve su archivo a `_OLD/`; para aplicarlos a `docs/` sin regenerar:
+
+```bash
+python3 scripts/calcada/aplicar_propuestas.py docs
+```
+
+`build.py` también los aplica al regenerar. Las capturas de antes y después están en `_propuestas/`.
+
 ## Estructura
 
 ```
