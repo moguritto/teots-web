@@ -120,6 +120,21 @@ def replace_eventon(html):
         html = replace_widget(html, cls, new)
     return html
 
+def fix_lang_and_blank(html):
+    """Idioma del documento en español y rel="noopener" en los enlaces que abren pestaña nueva."""
+    html = re.sub(r'<html lang="en-US"', '<html lang="es"', html, count=1)
+    def rel(m):
+        tag = m.group(0)
+        if not re.search(r'\btarget=["\']_blank["\']', tag, re.I):
+            return tag
+        r = re.search(r'\brel=(["\'])(.*?)\1', tag, re.I | re.S)
+        if r:
+            if re.search(r'\bnoopener\b|\bnoreferrer\b', r.group(2), re.I):
+                return tag
+            return tag[:r.start(2)] + (r.group(2) + ' noopener').strip() + tag[r.end(2):]
+        return tag[:2] + ' rel="noopener"' + tag[2:]
+    return re.sub(r'<a\b[^>]*>', rel, html, flags=re.I | re.S)
+
 def clean_html(html):
     # quitar scripts de seguimiento (PixelYourSite, Google)
     def drop_script(m):
@@ -142,6 +157,7 @@ def clean_html(html):
     html = re.sub(r"<link\b[^>]*(?:insta-gallery|youtube-feed-pro/css/(?:https|/|\.\./))[^>]*>", "", html, flags=re.I)
     for a, b in SUBS:
         html = re.sub(a, b, html, flags=re.S)
+    html = fix_lang_and_blank(html)
     return html
 
 def rewrite_html(html, dest, src_page):
