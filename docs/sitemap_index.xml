@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Índice de mapas del sitio. WordPress (Rank Math) publicaba aquí su índice;
+     se mantiene para que Search Console y los buscadores que lo tenían guardado
+     encuentren el mapa nuevo. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://teots.org/sitemap.xml</loc></sitemap>
+</sitemapindex>
