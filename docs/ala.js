@@ -13,6 +13,8 @@
   var calm = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var W = 0, H = 0, dpr = 1, wings = [], L = null, aim = null, raf = 0, onScreen = true, born = 0;
   var PAL = [[242, 180, 80], [238, 146, 128], [178, 150, 232], [140, 208, 202]];
+  // En móviles y tabletas la luz deriva despacio: basta con ~30 fotogramas por segundo y se ahorra batería.
+  var tactil = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches), ultimo = 0;
 
   function rng(s) {
     return function () {
@@ -229,6 +231,11 @@
 
   function frame(now) {
     raf = 0;
+    if ((tactil || W < 992) && ultimo && now - ultimo < 30) {
+      if (!calm && onScreen && !document.hidden) raf = requestAnimationFrame(frame);
+      return;
+    }
+    ultimo = now;
     var t = now - born, e = Math.min(1, t / 2600), g = calm ? 1 : 0.5 + 0.5 * (1 - Math.pow(1 - e, 3));
     var home = wings[0].at(0.44 + (calm ? 0 : 0.16 * Math.sin(t * 0.00019)), 0.5 + (calm ? 0 : 0.22 * Math.sin(t * 0.00031 + 1.3)));
     var tx = aim ? aim.x : home[0], ty = aim ? aim.y : home[1], f = calm ? 1 : 0.07;
