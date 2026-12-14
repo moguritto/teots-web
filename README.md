@@ -74,6 +74,8 @@ GitHub Pages publica la carpeta `docs/` de la rama `main` tal cual, sin compilar
   el mismo estilo; la página de error `docs/404.html` ya lo usa.
 - `docs/alba.js`: cabecera y menú. `docs/ala.js`: el ala de libélula de la portada.
 - `docs/fuentes/`: letras alojadas en la web (Spectral y Jost, licencia OFL).
+- `docs/fuentes/google/`: Nunito Sans y Poppins para las páginas calcadas, también alojadas aquí (licencia OFL,
+  de Fontsource) para no pedir nada a Google.
 - `docs/img/`: fotos optimizadas e imagen para compartir.
 
 ## Regenerar la copia calcada (solo para quien mantenga la web)
@@ -94,6 +96,17 @@ python3 scripts/calcada/accesibilidad.py docs
   - `CSS_EXTRA`: ajustes de CSS por página.
   - Las correcciones de erratas en `SUBS`.
 - `extra.txt`: archivos que Elementor carga a demanda. `test.cjs`: comprobación antigua con Playwright.
+
+## Propuestas opcionales
+
+`scripts/calcada/propuestas/` guarda cambios que se pueden quedar o no, uno por archivo (`p1_…`, `p2_…`).
+Para descartar uno, se mueve su archivo a `_OLD/`; para aplicarlos a `docs/` sin regenerar:
+
+```bash
+python3 scripts/calcada/aplicar_propuestas.py docs
+```
+
+`build.py` también los aplica al regenerar. Las capturas de antes y después están en `_propuestas/`.
 
 ## Estructura
 
