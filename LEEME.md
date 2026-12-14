@@ -13,7 +13,19 @@ Copia **calcada** de teots.org (26/10/2026): la web original de WordPress guarda
 - `docs/alba.css`: el diseño (colores, letras y piezas). Su cabecera explica cómo montar otra página con el mismo estilo.
 - `docs/alba.js`: cabecera y menú. `docs/ala.js`: el ala de libélula de la portada.
 - `docs/fuentes/`: letras alojadas en la web (Spectral y Jost, licencia OFL). `docs/img/`: fotos optimizadas e imagen para compartir.
-- La portada anterior sigue en el historial de Git. El resto de páginas siguen siendo la copia calcada.
+- La portada anterior sigue en el historial de Git.
+
+## Páginas interiores nuevas (diciembre de 2026)
+
+Las páginas principales ya no son la copia de WordPress: están hechas a mano con el mismo diseño de la portada («alba»). **No las regeneres con `scripts/calcada/build.py`**, porque las pisaría. Cada una lleva en su cabecera el comentario «Página rehecha en diciembre de 2026 con Claude Fable 5.2», para saber cuáles son.
+
+- **Rehechas (22):** Psicología, Proceso Crisálida, Contacto, Recursos, Vídeos, Libros, Documentales, Películas, Eneagrama, los nueve eneatipos, Sobre mí, Aviso legal, Política de privacidad y la página 404. La portada (noviembre) no se ha tocado.
+- **Siguen como copia de WordPress (24):** las 16 fichas de películas y documentales, Meditación y siete páginas a las que no enlaza nadie (Crisálida rabia y patrones, Descarga psico-corporal, Expresión corporal, La importancia de los hábitos, Retiro de verano 2023 y Yoga).
+- **Para hacer otra página interior:** copia `docs/psicologia/index.html`, cambia título, descripción, dirección canónica y contenido, y ajusta los `../` según la profundidad de la carpeta. Las piezas (portadilla, pliego, prosa, lista, tabla, fichas, vídeos, lugares, eneagrama) están explicadas en `docs/alba.css`, en el bloque «Páginas interiores».
+- **Fotos nuevas** en `docs/img/`: `libros/` (cubiertas), `carteles/` (películas y documentales) y `videos/` (carátulas, con el identificador de YouTube como nombre). Los vídeos se abren al pulsar, con el reproductor sin cookies; hasta entonces la página no pide nada a YouTube.
+- **Lo que no se trasladó:** las descargas en PDF de libros de las páginas de Eneagrama (obras con derechos; quedan los enlaces de compra) y los mapas incrustados de Google en Contacto (quedan los enlaces de ubicación). Las versiones anteriores siguen en el historial de Git.
+- **Comprobado el 14/12/2026:** enlaces e imágenes internos de las 23 páginas con este diseño, una sola `h1` por página, textos alternativos, y vista en ordenador y en móvil. Los 83 vídeos se comprobaron en YouTube: cuatro ya no existían y se quitaron; uno no permite incrustarse y solo enlaza.
+- **Pendiente de decidir:** pasar las fichas de películas y documentales al diseño nuevo (hoy incrustan la película completa desde Drive o Mega), el enlace del GPT del eneatipo 1 y el resto de páginas sueltas.
 
 ## Cambiar un texto (lo más fácil)
 

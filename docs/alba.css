@@ -10,6 +10,8 @@
    2. Copia de la portada la cabecera (<header class="cabecera">), el menú
       (<dialog id="menu">) y el pie (<footer class="pie">). En páginas sin
       portada de noche, la cabecera lleva además la clase «solida».
+      Para una página interior es más fácil copiar psicologia/index.html
+      (ver el bloque «Páginas interiores», al final de esta hoja).
    3. Monta el contenido con estas piezas, sin estilos nuevos salvo necesidad:
       .tramo (+ .papel | .noche)  franja de página      .ancho    contenedor
       .titulo    título de sección (h2)                 .entrada  párrafo destacado
@@ -342,6 +344,12 @@ a{color:inherit}
 .prosa .acciones{margin-top:2rem}
 .prosa .menor,.menor{font:400 var(--t-menor)/1.5 var(--sans);color:var(--tinta-suave)}
 .noche .menor{color:var(--clara-suave)}
+
+.legal-texto{max-width:46rem}
+.legal-texto p,.legal-texto li{max-width:none;font-size:1.0625rem;line-height:1.65}
+.legal-texto h2:not(.titulo){font-size:var(--t-2);margin-top:2em}
+.lista a{text-decoration:none}
+.lista a:hover{color:var(--lila)}
 
 /* ---------- lista con filetes ---------- */
 .lista{list-style:none;margin:0;padding:0;border-top:1px solid var(--tinta)}
