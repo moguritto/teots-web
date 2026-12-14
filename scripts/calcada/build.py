@@ -142,6 +142,26 @@ def fix_skip_link(html):
         html = html.replace('<div data-elementor-type="wp-page"', '<div id="content" data-elementor-type="wp-page"', 1)
     return html
 
+TRADUCCIONES = [
+    ('>Videos<', '>Vídeos<'), ('>VIDEOS</span>', '>VÍDEOS</span>'),
+    ('<title>Videos |', '<title>Vídeos |'), ('content="Videos', 'content="Vídeos'),
+    ('aria-label="Menu Toggle"', 'aria-label="Abrir o cerrar el menú"'),
+    ('elementor-screen-only">Menu<', 'elementor-screen-only">Menú<'),
+    ('elementor-screen-only">Phone<', 'elementor-screen-only">Teléfono<'),
+    ('elementor-screen-only">Whatsapp<', 'elementor-screen-only">WhatsApp<'),
+    ('elementor-screen-only">Youtube<', 'elementor-screen-only">YouTube<'),
+    ('elementor-screen-only">Facebook-f<', 'elementor-screen-only">Facebook<'),
+    ('elementor-screen-only">Telegram-plane<', 'elementor-screen-only">Telegram<'),
+    ('"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselWrapperAriaLabel":"Carousel | Horizontal scrolling: Arrow Left & Right","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"',
+     '"shareOnFacebook":"Compartir en Facebook","shareOnTwitter":"Compartir en Twitter","pinIt":"Guardar en Pinterest","download":"Descargar","downloadImage":"Descargar imagen","fullscreen":"Pantalla completa","zoom":"Ampliar","share":"Compartir","playVideo":"Reproducir vídeo","previous":"Anterior","next":"Siguiente","close":"Cerrar","a11yCarouselWrapperAriaLabel":"Carrusel | Desplazamiento horizontal: flechas izquierda y derecha","a11yCarouselPrevSlideMessage":"Diapositiva anterior","a11yCarouselNextSlideMessage":"Diapositiva siguiente","a11yCarouselFirstSlideMessage":"Esta es la primera diapositiva","a11yCarouselLastSlideMessage":"Esta es la última diapositiva","a11yCarouselPaginationBulletMessage":"Ir a la diapositiva"'),
+]
+
+def traducir_restos(html):
+    """Textos de WordPress/Elementor que quedaron en inglés (menú, lectores de pantalla, carrusel)."""
+    for a, b in TRADUCCIONES:
+        html = html.replace(a, b)
+    return html
+
 def clean_html(html):
     # quitar scripts de seguimiento (PixelYourSite, Google)
     def drop_script(m):
@@ -166,6 +186,7 @@ def clean_html(html):
         html = re.sub(a, b, html, flags=re.S)
     html = fix_lang_and_blank(html)
     html = fix_skip_link(html)
+    html = traducir_restos(html)
     return html
 
 def rewrite_html(html, dest, src_page):
