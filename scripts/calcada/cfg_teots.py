@@ -35,3 +35,5 @@ META = {
     "meditacion/": (None, "Meditación en Teots: sesiones grupales e individuales de respiración y meditación (Vipassana, Anapana, Metta, Hara) para encontrar calma y presencia."),
     "yoga/": (None, "Yoga en Teots: clases de Hatha yoga individuales o en grupo, presenciales u online, para equilibrar cuerpo, mente y emoción."),
 }
+# Errata en un enlace de descarga del eneatipo 5
+SUBS += [(r'https://drive\.google\.Acom/', 'https://drive.google.com/')]
