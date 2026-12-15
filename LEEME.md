@@ -27,6 +27,17 @@ Las páginas principales ya no son la copia de WordPress: están hechas a mano c
 - **Comprobado el 14/12/2026:** enlaces e imágenes internos de las 23 páginas con este diseño, una sola `h1` por página, textos alternativos, y vista en ordenador y en móvil. Los 83 vídeos se comprobaron en YouTube: cuatro ya no existían y se quitaron; uno no permite incrustarse y solo enlaza.
 - **Pendiente de decidir:** pasar las fichas de películas y documentales al diseño nuevo (hoy incrustan la película completa desde Drive o Mega), el enlace del GPT del eneatipo 1 y el resto de páginas sueltas.
 
+## Megamenú (diciembre de 2026)
+
+En ordenador, cada entrada de la cabecera abre una hoja a todo el ancho (de noche sobre la portada, clara cuando la cabecera es sólida). En móvil, el menú a pantalla completa enseña las secciones de cada página.
+
+- **Una sola fuente:** la lista `MENU` de `docs/alba.js`. Para cambiar un texto, un enlace o una foto de las hojas se cambia allí y vale para todas las páginas. El editor visual no llega a esos textos; los nombres de la cabecera (Psicología, Recursos…) sí se siguen cambiando en cada página.
+- **No toca el HTML de las páginas:** `alba.js` monta el menú sobre la cabecera que ya lleva cada una. Sin JavaScript queda el menú sencillo de siempre. Una página nueva que copie la cabecera lo tiene sin hacer nada.
+- **Estilos:** bloque «Megamenú» al final de `docs/alba.css`. **Fotos:** `docs/img/menu/`.
+- **Añadir una entrada con hoja:** poner su enlace en la cabecera de las páginas y su ficha en `MENU` (misma dirección).
+- **Comprobado el 15/12/2026 en Chrome:** ratón (abrir, pasar a la hoja, cruzar rápido la barra, salir), teclado (el botón de la flecha abre, Tab entra en la hoja, Escape cierra), táctil, anchos desde 992 px y el menú sencillo sin JavaScript. Sin probar en Safari ni en Firefox.
+- Las páginas que siguen como copia de WordPress no lo llevan (tienen su cabecera antigua).
+
 ## Cambiar un texto (lo más fácil)
 
 Abre el **editor visual**: https://teots.org/editor/ — sirve para las cinco webs (Espacio TEOTS, TEOTS, APDER, Iani Village y TEOTS AI). Pincha un texto, una foto o un enlace en la página, cámbialo y pulsa **Publicar**. La primera vez en cada dispositivo pide conectar con GitHub (los pasos están en el propio editor).

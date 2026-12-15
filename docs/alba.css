@@ -110,8 +110,8 @@ a{color:inherit}
 .nav{display:none}
 .nav ul{list-style:none;margin:0;padding:0}
 .nav>ul{display:flex;align-items:center;gap:clamp(1rem,2.2vw,2.1rem)}
-.nav a{display:block;padding:.45rem 0;font-weight:500;font-size:1rem;letter-spacing:.015em;text-decoration:none;border-bottom:1px solid transparent}
-.nav a:hover,.nav a[aria-current]{border-bottom-color:currentColor}
+.nav>ul>li>a,.nav .sub>ul a{display:block;padding:.45rem 0;font-weight:500;font-size:1rem;letter-spacing:.015em;text-decoration:none;border-bottom:1px solid transparent}
+.nav>ul>li>a:hover,.nav>ul>li>a[aria-current],.nav .sub>ul a:hover,.nav .sub>ul a[aria-current]{border-bottom-color:currentColor}
 .nav .sub{position:relative}
 .nav .sub ul{position:absolute;left:-1.2rem;top:100%;min-width:13rem;padding:.6rem 1.2rem .8rem;background:var(--papel);color:var(--tinta);border-radius:.75rem;box-shadow:0 18px 40px -18px rgba(18,17,32,.45),0 0 0 1px var(--linea);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s}
 .nav .sub:hover ul,.nav .sub:focus-within ul{opacity:1;visibility:visible;transform:none}
@@ -493,3 +493,119 @@ a.tapa:hover img{transform:scale(1.035)}
 .cierre-claro{border-top:1px solid var(--linea)}
 
 @media print{.portadilla{background:#fff;color:#000}.portadilla::after,.cuadro::after{display:none}}
+
+/* ==========================================================================
+   Megamenú (dic. 2026)
+
+   alba.js lo monta sobre el menú de la cabecera a partir de UNA sola lista
+   (MENU, en alba.js): para cambiar un texto o un enlace del menú se cambia
+   allí y vale para toda la web. Sin JavaScript queda el menú sencillo.
+   En ordenador, cada entrada abre una hoja a todo el ancho que cuelga de la
+   cabecera: de noche sobre la portada y clara cuando la cabecera es sólida.
+   En móvil, el menú a pantalla completa enseña las secciones de cada página.
+
+   .con-panel  entrada con hoja (li)          .abre-panel  botón que la abre
+   .panel      contenido de la hoja           .m-hoja      fondo común que se despliega
+   .p-frase    frase y enlace principal       .p-filas     enlaces con filete
+   .p-lado     foto, figura o datos           .p-fotos     tira de fotos
+   .m-velo     velo sobre el resto de la página
+   ========================================================================== */
+:root{--sale:cubic-bezier(.16,1,.3,1)}
+.cabecera{--m-fondo:var(--noche);--m-texto:var(--clara);--m-suave:var(--clara-suave);--m-linea:var(--linea-noche);--m-acento:var(--luz);--m-sombra:0 44px 80px -46px rgba(0,0,0,.75)}
+.cabecera.solida{--m-fondo:var(--papel);--m-texto:var(--tinta);--m-suave:var(--tinta-suave);--m-linea:var(--linea);--m-acento:var(--lila);--m-sombra:0 36px 64px -38px rgba(18,17,32,.42)}
+.cabecera.abierta{background:var(--m-fondo);box-shadow:0 1px 0 var(--m-linea);-webkit-backdrop-filter:none;backdrop-filter:none}
+
+/* ---------- la barra ---------- */
+.nav.mega>ul>li{display:flex;align-items:center;position:static}
+.nav.mega>ul>li>a{white-space:nowrap}
+@media (min-width:62rem) and (max-width:70rem){.nav.mega>ul{gap:.8rem}.cabecera .barra{gap:1rem}}
+.abre-panel{display:grid;place-items:center;flex:none;width:1.5rem;height:1.75rem;margin:0 -.4rem 0 .05rem;padding:0;border:0;border-radius:.3rem;background:none;color:inherit;cursor:pointer}
+.abre-panel svg{width:.66rem;height:.66rem;transition:transform .4s var(--sale)}
+.abre-panel[aria-expanded="true"] svg{transform:rotate(180deg)}
+.con-panel.abre>a{border-bottom-color:currentColor}
+
+/* ---------- la hoja y el velo ---------- */
+.m-hoja{position:absolute;inset:100% 0 auto 0;z-index:-1;height:0;background-color:var(--m-fondo);box-shadow:var(--m-sombra);clip-path:inset(0 0 100% 0);pointer-events:none;transition:clip-path .2s ease-in,height .34s var(--sale),background-color .25s}
+.cabecera:not(.solida) .m-hoja{background-image:radial-gradient(56% 130% at 88% 136%,rgba(242,180,80,.18),rgba(232,169,160,.07) 44%,transparent 70%)}
+.m-hoja::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent 8%,rgba(246,226,190,.28) 45%,rgba(242,180,80,.75) 82%,rgba(232,169,160,.5))}
+.cabecera.abierta .m-hoja{clip-path:inset(0 0 -7rem 0);transition:clip-path .55s var(--sale),height .34s var(--sale),background-color .25s}
+.m-velo{position:fixed;inset:0;z-index:39;background:rgba(18,17,32,.46);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.m-velo.ve{opacity:1;visibility:visible;transition:opacity .4s}
+
+/* ---------- el contenido de cada hoja ---------- */
+.panel{position:absolute;inset:100% 0 auto 0;visibility:hidden;opacity:0;color:var(--m-texto);font-family:var(--serif);transition:opacity .14s,visibility 0s .14s}
+.con-panel.abre>.panel{visibility:visible;opacity:1;transition:opacity .3s .06s,visibility 0s}
+.panel>.ancho{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(1.5rem,3vw,3rem);align-items:start;min-height:26.75rem;padding-block:clamp(2rem,3.2vw,2.9rem) clamp(2.3rem,3.6vw,3.2rem)}
+.panel ul{list-style:none;margin:0;padding:0}
+.p-frase{grid-column:1/5}
+.p-filas{grid-column:5/10}
+.p-lado{grid-column:10/13}
+.p-fotos{grid-column:5/13}
+.frase{margin:0;max-width:14em;font:300 clamp(1.45rem,1.08rem + 1vw,1.9rem)/1.24 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+.p-frase .apunte{margin:.95rem 0 0;max-width:23em;font:400 var(--t-menor)/1.5 var(--sans);color:var(--m-suave)}
+.ir{display:inline-flex;align-items:center;gap:.4rem;color:var(--m-acento);font:500 1.0625rem/1.3 var(--sans);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em}
+.ir:hover{text-decoration-thickness:2px}
+.ir svg{flex:none;width:1.05rem;height:1.05rem}
+.p-frase>.ir{margin-top:1.45rem}
+.p-acciones{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.5rem;margin:1.55rem 0 0}
+
+.p-filas{border-top:1px solid var(--m-linea)}
+.p-filas a{display:grid;grid-template-columns:minmax(0,1fr) 1.15rem;column-gap:1rem;align-items:center;padding:.8rem 0 .9rem;border-bottom:1px solid var(--m-linea);text-decoration:none;transition:border-color .25s}
+.p-filas .n{display:block;font:400 1.3125rem/1.25 var(--serif);transition:color .2s}
+.p-filas .d{display:block;margin-top:.12rem;font:400 var(--t-menor)/1.45 var(--sans);color:var(--m-suave)}
+.p-filas svg{width:1.15rem;height:1.15rem;color:var(--m-acento);opacity:0;transform:translateX(-.6rem);transition:opacity .2s,transform .45s var(--sale)}
+.p-filas a:hover,.p-filas a:focus-visible{border-bottom-color:var(--m-acento)}
+.p-filas a:hover .n,.p-filas a:focus-visible .n,.p-filas a[aria-current] .n{color:var(--m-acento)}
+.p-filas a:hover svg,.p-filas a:focus-visible svg{opacity:1;transform:none}
+
+.p-lado>a{display:block;text-decoration:none}
+.p-foto{display:block;overflow:hidden;border-radius:.4rem;background:rgba(127,120,150,.16)}
+.p-foto img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;transition:transform .8s var(--sale)}
+.p-foto.apaisada img{aspect-ratio:4/3}
+.p-foto.retrato{max-width:13.25rem}
+.p-foto.retrato img{aspect-ratio:4/5}
+.p-lado>a:hover img{transform:scale(1.045)}
+.p-pie{display:block;margin-top:.75rem;font:400 var(--t-menor)/1.45 var(--sans);color:var(--m-suave);text-decoration:none}
+.p-pie strong{display:block;font:400 1.1875rem/1.25 var(--serif);color:var(--m-texto);transition:color .2s}
+a:hover>.p-pie strong,a.p-pie:hover strong{color:var(--m-acento)}
+.p-fotos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.8rem,1.5vw,1.3rem)}
+.p-fotos img{aspect-ratio:4/5}
+.p-fotos .p-pie{margin-top:.55rem;color:var(--m-texto)}
+.p-datos{display:grid;gap:1.25rem}
+.p-datos li{border-top:1px solid var(--m-linea);padding-top:.8rem}
+.p-datos span{display:block;margin-bottom:.1rem;font:400 var(--t-menor)/1.4 var(--sans);color:var(--m-suave)}
+.p-datos a{font:300 1.4rem/1.25 var(--serif);text-decoration:none;border-bottom:1px solid var(--m-linea);transition:color .2s,border-color .2s}
+.p-datos a:hover{color:var(--m-acento);border-bottom-color:var(--m-acento)}
+.p-lado .enea{max-width:none;margin:-.9rem 0 -.5rem}
+.panel .enea .hex{stroke:var(--m-acento)}
+.panel .enea .zona{fill:transparent}
+.panel .enea a:hover text,.panel .enea a:focus-visible text{fill:var(--m-acento)}
+.panel .enea a:hover .punto,.panel .enea a:focus-visible .punto{fill:var(--m-acento)}
+.cabecera.solida .panel :focus-visible,.cabecera.solida .abre-panel:focus-visible{outline-color:var(--lila)}
+
+/* ---------- menú a pantalla completa (móvil) ---------- */
+.menu .secundario{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.4rem;padding:0 0 1.05rem}
+.menu .secundario a{display:block;padding:.34rem 0;text-decoration:none;transition:color .2s}
+.menu .secundario a:hover,.menu .secundario a:active{color:var(--clara)}
+.menu .barra{position:sticky;top:0;z-index:1;margin-bottom:1rem;padding-block:.95rem;background:var(--noche)}
+.menu .ancho{padding-top:0}
+.menu .apunte{margin:0;padding:0 0 1.1rem;max-width:25em;font:400 1.0625rem/1.5 var(--sans);color:var(--clara-suave)}
+.menu .principal>li>a[aria-current]{color:var(--luz)}
+
+/* ---------- movimiento: la hoja se despliega una vez y el contenido sube ---------- */
+@keyframes m-sube{from{opacity:0;transform:translateY(.7rem)}}
+@media (prefers-reduced-motion:no-preference){
+  .con-panel.abre>.panel>.ancho>*{animation:m-sube .6s var(--sale) both}
+  .con-panel.abre>.panel>.ancho>:nth-child(2){animation-delay:.05s}
+  .con-panel.abre>.panel>.ancho>:nth-child(3){animation-delay:.1s}
+  .menu[open] .principal>li,.menu[open] .acciones{animation:m-sube .7s var(--sale) both}
+  .menu[open] .principal>li:nth-child(2){animation-delay:.04s}
+  .menu[open] .principal>li:nth-child(3){animation-delay:.08s}
+  .menu[open] .principal>li:nth-child(4){animation-delay:.12s}
+  .menu[open] .principal>li:nth-child(5){animation-delay:.16s}
+  .menu[open] .acciones{animation-delay:.22s}
+}
+@media (prefers-reduced-motion:reduce){
+  .m-hoja,.cabecera.abierta .m-hoja,.panel,.con-panel.abre>.panel,.m-velo,.m-velo.ve{transition-duration:.01s;transition-delay:0s}
+}
+@media print{.m-hoja,.m-velo,.panel{display:none}}
