@@ -19,7 +19,7 @@ Copia **calcada** de teots.org (26/10/2026): la web original de WordPress guarda
 
 Las páginas principales ya no son la copia de WordPress: están hechas a mano con el mismo diseño de la portada («alba»). **No las regeneres con `scripts/calcada/build.py`**, porque las pisaría. Cada una lleva en su cabecera el comentario «Página rehecha en diciembre de 2026 con Claude Fable 5.2», para saber cuáles son.
 
-- **Rehechas (22):** Psicología, Proceso Crisálida, Contacto, Recursos, Vídeos, Libros, Documentales, Películas, Eneagrama, los nueve eneatipos, Sobre mí, Aviso legal, Política de privacidad y la página 404. La portada (noviembre) no se ha tocado.
+- **Rehechas (22):** Psicología, Proceso Crisálida, Contacto, Recursos, Vídeos, Libros (estas tres son redirecciones a la Biblioteca desde el 16/12/2026), Documentales, Películas, Eneagrama, los nueve eneatipos, Sobre mí, Aviso legal, Política de privacidad y la página 404. La portada (noviembre) no se ha tocado.
 - **Siguen como copia de WordPress (24):** las 16 fichas de películas y documentales, Meditación y siete páginas a las que no enlaza nadie (Crisálida rabia y patrones, Descarga psico-corporal, Expresión corporal, La importancia de los hábitos, Retiro de verano 2023 y Yoga).
 - **Para hacer otra página interior:** copia `docs/psicologia/index.html`, cambia título, descripción, dirección canónica y contenido, y ajusta los `../` según la profundidad de la carpeta. Las piezas (portadilla, pliego, prosa, lista, tabla, fichas, vídeos, lugares, eneagrama) están explicadas en `docs/alba.css`, en el bloque «Páginas interiores».
 - **Fotos nuevas** en `docs/img/`: `libros/` (cubiertas), `carteles/` (películas y documentales) y `videos/` (carátulas, con el identificador de YouTube como nombre). Los vídeos se abren al pulsar, con el reproductor sin cookies; hasta entonces la página no pide nada a YouTube.
@@ -31,12 +31,23 @@ Las páginas principales ya no son la copia de WordPress: están hechas a mano c
 
 En ordenador, cada entrada de la cabecera abre una hoja a todo el ancho (de noche sobre la portada, clara cuando la cabecera es sólida). En móvil, el menú a pantalla completa enseña las secciones de cada página.
 
-- **Una sola fuente:** la lista `MENU` de `docs/alba.js`. Para cambiar un texto, un enlace o una foto de las hojas se cambia allí y vale para todas las páginas. El editor visual no llega a esos textos; los nombres de la cabecera (Psicología, Recursos…) sí se siguen cambiando en cada página.
+- **Una sola fuente:** la lista `MENU` de `docs/alba.js`. Para cambiar un texto, un enlace o una foto de las hojas se cambia allí y vale para todas las páginas. El editor visual no llega a esos textos; los nombres de la cabecera (Psicología, Biblioteca…) sí se siguen cambiando en cada página.
 - **No toca el HTML de las páginas:** `alba.js` monta el menú sobre la cabecera que ya lleva cada una. Sin JavaScript queda el menú sencillo de siempre. Una página nueva que copie la cabecera lo tiene sin hacer nada.
 - **Estilos:** bloque «Megamenú» al final de `docs/alba.css`. **Fotos:** `docs/img/menu/`.
 - **Añadir una entrada con hoja:** poner su enlace en la cabecera de las páginas y su ficha en `MENU` (misma dirección).
 - **Comprobado el 15/12/2026 en Chrome:** ratón (abrir, pasar a la hoja, cruzar rápido la barra, salir), teclado (el botón de la flecha abre, Tab entra en la hoja, Escape cierra), táctil, anchos desde 992 px y el menú sencillo sin JavaScript. Sin probar en Safari ni en Firefox.
 - Las páginas que siguen como copia de WordPress no lo llevan (tienen su cabecera antigua).
+
+## Biblioteca (diciembre de 2026)
+
+`/biblioteca/` sustituye a «Recursos» desde el 16/12/2026: catálogo de 164 libros con buscador, filtros y una ficha por libro; «Ver y escuchar» (156 vídeos, charlas, meditaciones y músicas) y «Apoyos y servicios». La estructura sigue la de la biblioteca de APDER, con el diseño «alba».
+
+- **Se genera, no se edita a mano:** `python3 scripts/biblioteca/generar.py` escribe `docs/biblioteca/index.html`, las 164 fichas (`docs/biblioteca/<libro>/`), `ver-y-escuchar/`, `apoyos/`, las redirecciones de las direcciones antiguas y el mapa del sitio. Para cambiar un libro o un material se cambia el dato en `scripts/biblioteca/libros.json` o `materiales.json` y se vuelve a lanzar. Un cambio hecho con el editor visual en esas páginas se pierde al regenerar.
+- **A mano:** `docs/biblioteca/biblioteca.css` y `biblioteca.js` (si cambian, subir `V` en `generar.py`). La cabecera y el pie de estas páginas salen de `scripts/biblioteca/maqueta.py`: si cambia el menú de la web hay que cambiarlo allí, en las páginas hechas a mano y en `MENU`.
+- **Tapas:** dibujadas con CSS (el color del estante y un sol que asoma). No hay fotos de cubiertas.
+- **Datos:** `libros.json` es la selección de libros para pacientes (28/11/2026). `materiales.json` lleva solo campos públicos. En «Ver y escuchar» entra lo que tiene enlace público comprobado; quedan fuera audiolibros y películas completas, Instagram, textos, carpetas y lo que pide ir acompañado. Cada ficha enlaza a su página original: no se incrusta nada ni se guardan miniaturas (`docs/img/videos/` ya no se usa).
+- **Direcciones antiguas:** `/recursos/`, `/recursos/libros/` y `/libros/` llevan a `/biblioteca/`; `/recursos/videos/` y `/videos/`, a `/biblioteca/ver-y-escuchar/`. Películas y Documentales siguen en `/recursos/peliculas/` y `/recursos/documentales/`, ahora dentro de Biblioteca.
+- **Comprobado el 16/12/2026:** enlaces internos de las 187 páginas con este diseño; los 164 enlaces a librerías (cada página lleva el ISBN y el título del libro); filtros, buscador, orden, enlace copiable, teclado, móvil y sin JavaScript, en Chrome. Sin probar en Safari ni en Firefox.
 
 ## Cambiar un texto (lo más fácil)
 

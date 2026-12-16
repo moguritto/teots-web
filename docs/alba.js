@@ -92,17 +92,17 @@
         ['img/menu/sala-eter.webp', 'Sala Éter', 'Butaca de madera clara, estantería y un mapamundi'],
         ['img/menu/sala-esencia.webp', 'Sala Esencia', 'Sofá blanco con cojines mostaza y un cuadro de Buda']
       ] },
-    { id: 'recursos', nombre: 'Recursos', href: 'recursos/',
-      frase: 'Biblioteca Teots: libros, vídeos, películas, documentales y eneagrama.',
-      ir: 'Ver todos los recursos',
+    { id: 'biblioteca', nombre: 'Biblioteca', href: 'biblioteca/',
+      frase: 'Libros, vídeos, meditaciones y música para acompañar un proceso.',
+      ir: 'Entrar en la biblioteca',
       filas: [
-        ['Libros', 'recursos/libros/', 'Eckhart Tolle, Carl Rogers, Claudio Naranjo y otros autores.'],
-        ['Vídeos', 'recursos/videos/', 'Meditación, Claudio Naranjo, Eckhart Tolle y Alan Watts.'],
+        ['Libros', 'biblioteca/#catalogo', '164 lecturas elegidas, ordenadas por temas.'],
+        ['Ver y escuchar', 'biblioteca/ver-y-escuchar/', 'Vídeos, charlas, meditaciones y música.'],
         ['Películas', 'recursos/peliculas/', 'Soul, El guerrero pacífico, La cabaña y otras.'],
         ['Documentales', 'recursos/documentales/', 'La sabiduría del trauma, Niño divino, Crazywise y otros.']
       ],
       lado: { figura: true, titulo: 'Eneagrama', pie: 'Los nueve eneatipos, con test, libros y vídeos.', href: 'eneagrama/' },
-      movil: [['Eneagrama', 'eneagrama/']] },
+      movil: [['Eneagrama', 'eneagrama/'], ['Apoyos y servicios', 'biblioteca/apoyos/']] },
     { id: 'contacto', nombre: 'Contacto', href: 'contacto/',
       frase: 'En A Coruña, en Lugo y online.',
       botones: true,
@@ -291,7 +291,7 @@
       MENU.forEach(function (x) { if (url(x.href) === a.href) m = x; });
       if (!m) return;
       if (!a.hasAttribute('aria-current')) {
-        c = actual(m.href) || (m.id === 'recursos' && /\/eneagrama\//.test(location.pathname) ? 'true' : null);
+        c = actual(m.href) || (m.id === 'biblioteca' && /\/(eneagrama|recursos)\//.test(location.pathname) ? 'true' : null);
         if (c) a.setAttribute('aria-current', c);
       }
       sub = (m.filas || []).filter(function (f) { return f[3] !== 'solo-hoja'; }).concat(m.movil || []);
