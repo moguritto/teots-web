@@ -96,7 +96,7 @@
       frase: 'Libros, vídeos, meditaciones y música para acompañar un proceso.',
       ir: 'Entrar en la biblioteca',
       filas: [
-        ['Libros', 'biblioteca/#catalogo', '164 lecturas elegidas, ordenadas por temas.'],
+        ['Libros', 'biblioteca/#catalogo', '170 lecturas elegidas, ordenadas por temas.'],
         ['Ver y escuchar', 'biblioteca/ver-y-escuchar/', 'Vídeos, charlas, meditaciones y música.'],
         ['Películas', 'recursos/peliculas/', 'Soul, El guerrero pacífico, La cabaña y otras.'],
         ['Documentales', 'recursos/documentales/', 'La sabiduría del trauma, Niño divino, Crazywise y otros.']

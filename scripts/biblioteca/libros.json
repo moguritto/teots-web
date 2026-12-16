@@ -1,6 +1,6 @@
 {
  "version": "2026-11-28",
- "fuente": "Iani (Claude Opus 5.5) para Mannu",
+ "fuente": "Iani (Claude Opus 5.5) para Mannu · + 6 libros de la página antigua (16-12-2026)",
  "grupos": [
   {
    "id": "raices",
@@ -185,7 +185,8 @@
     "01ba5dcf2c",
     "7a94d5d468",
     "0060a18b6f",
-    "84c5ca36a5"
+    "84c5ca36a5",
+    "47121e19e7"
    ]
   },
   {
@@ -339,7 +340,11 @@
     "cf8c614c1e",
     "2a290a613a",
     "3f420639d4",
-    "FOSTER1"
+    "FOSTER1",
+    "aa2bde5ecc",
+    "f410adb716",
+    "2570d66a42",
+    "47121e19e7"
    ]
   },
   {
@@ -356,7 +361,8 @@
     "23b0606cc5",
     "ca87802039",
     "0b5bfdddc8",
-    "ffadf73ec5"
+    "ffadf73ec5",
+    "bea65ca67a"
    ]
   },
   {
@@ -398,7 +404,8 @@
     "2fbb943400",
     "aab59a8737",
     "0011bdaf14",
-    "c4da442f42"
+    "c4da442f42",
+    "f2bf415047"
    ]
   },
   {
@@ -519,6 +526,7 @@
    "isbn": "9788493670672",
    "url": "https://www.casadellibro.com/libro-donde-estan-las-monedas-las-claves-del-vinculo-logrado-entre-hijos-y-padres/9788493670672/1690204",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8493670677",
    "temas": [
     "infancia"
    ],
@@ -541,6 +549,7 @@
    "isbn": "9788484455738",
    "url": "https://www.casadellibro.com/libro-volver-a-casa/9788484455738/2625185",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484455734",
    "temas": [
     "infancia"
    ],
@@ -563,6 +572,7 @@
    "isbn": "9788490668108",
    "url": "https://www.casadellibro.com/libro-el-drama-del-nino-dotado/9788490668108/11347352",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8490668108",
    "temas": [
     "infancia"
    ],
@@ -585,6 +595,7 @@
    "isbn": "9788416579020",
    "url": "https://www.casadellibro.com/libro-hijos-adultos-de-padres-emocionalmente-inmaduros/9788416579020/4729758",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8416579024",
    "temas": [
     "infancia"
    ],
@@ -607,6 +618,7 @@
    "isbn": "9788416572830",
    "url": "https://www.polifemo.com/libros/los-patitos-feos/210120/",
    "tienda": "Polifemo",
+   "amazon": "https://www.amazon.es/s?k=9788416572830",
    "temas": [
     "infancia"
    ],
@@ -629,6 +641,7 @@
    "isbn": "9788490668825",
    "url": "https://www.casadellibro.com/libro-el-cuerpo-nunca-miente/9788490668825/11753081",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8490668825",
    "temas": [
     "infancia",
     "cuerpo"
@@ -652,6 +665,7 @@
    "isbn": "9788497933889",
    "url": "https://www.casadellibro.com/libro-carta-al-padre/9788497933889/970923",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8497933885",
    "temas": [
     "infancia",
     "novelas"
@@ -675,6 +689,7 @@
    "isbn": "9788410299047",
    "url": "https://www.casadellibro.com/libro-me-llamo-lucy-barton/9788410299047/16561815",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8410299046",
    "temas": [
     "infancia",
     "novelas"
@@ -698,6 +713,7 @@
    "isbn": "9788420426402",
    "url": "https://www.casadellibro.com/libro-el-olvido-que-seremos/9788420426402/5804791",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8420426407",
    "temas": [
     "infancia",
     "duelo"
@@ -721,6 +737,7 @@
    "isbn": "9788484456810",
    "url": "https://www.casadellibro.com/libro-este-dolor-no-es-mio/9788484456810/5969570",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484456811",
    "temas": [
     "linaje"
    ],
@@ -743,6 +760,7 @@
    "isbn": "9788433021816",
    "url": "https://www.casadellibro.com/libro-las-constelaciones-familiares/9788433021816/1162966",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8433021818",
    "temas": [
     "linaje"
    ],
@@ -765,6 +783,7 @@
    "isbn": "9788494998485",
    "url": "https://www.casadellibro.com/libro-vivir-en-el-alma/9788494998485/17963310",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/849499848X",
    "temas": [
     "linaje"
    ],
@@ -787,6 +806,7 @@
    "isbn": "9788430627035",
    "url": "https://www.casadellibro.com/libro-ay-mis-ancestros/9788430627035/14519583",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8430627030",
    "temas": [
     "linaje"
    ],
@@ -809,6 +829,7 @@
    "isbn": "9788425427527",
    "url": "https://www.casadellibro.com/libro-ordenes-del-amor/9788425427527/1895746",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425427525",
    "temas": [
     "linaje"
    ],
@@ -831,6 +852,7 @@
    "isbn": "9788426424273",
    "url": "https://www.casadellibro.com/libro-lexico-familiar/9788426424273/13013662",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8426424279",
    "temas": [
     "linaje"
    ],
@@ -853,6 +875,7 @@
    "isbn": "9788484459590",
    "url": "https://www.casadellibro.com/libro-sanar-el-trauma-colectivo/9788484459590/12612907",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484459594",
    "temas": [
     "linaje",
     "trauma"
@@ -876,6 +899,7 @@
    "isbn": "9788408262343",
    "url": "https://www.casadellibro.com/libro-las-cicatrices-no-duelen/9788408262343/13083790",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8408262343",
    "temas": [
     "trauma"
    ],
@@ -898,6 +922,7 @@
    "isbn": "9788484459484",
    "url": "https://www.casadellibro.com/libro-sanar-el-trauma/9788484459484/12559498",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484459489",
    "temas": [
     "trauma"
    ],
@@ -920,6 +945,7 @@
    "isbn": "9788411193665",
    "url": "https://www.casadellibro.com/libro-curar-el-trauma/9788411193665/18275342",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8411193667",
    "temas": [
     "trauma"
    ],
@@ -942,6 +968,7 @@
    "isbn": "9788408318484",
    "url": "https://www.casadellibro.com/libro-el-cuerpo-lleva-la-cuenta/9788408318484/17994795",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8408318489",
    "temas": [
     "trauma"
    ],
@@ -964,6 +991,7 @@
    "isbn": "9788492917167",
    "url": "https://www.casadellibro.com/libro-el-mito-de-la-normalidad/9788492917167/13646235",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8492917164",
    "temas": [
     "trauma"
    ],
@@ -986,6 +1014,7 @@
    "isbn": "9788412475203",
    "url": "https://www.casadellibro.com/libro-no-hay-partes-malas/9788412475203/12732276",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8412475208",
    "temas": [
     "trauma",
     "autoestima"
@@ -1009,6 +1038,7 @@
    "isbn": "9791399028720",
    "url": "https://www.casadellibro.com/libro-trauma-y-recuperacion/9791399028720/17080705",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9791399028720",
    "temas": [
     "trauma"
    ],
@@ -1031,6 +1061,7 @@
    "isbn": "9788408310020",
    "url": "https://www.casadellibro.com/libro-los-dones-de-la-imperfeccion/9788408310020/17135135",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/840831002X",
    "temas": [
     "autoestima"
    ],
@@ -1053,6 +1084,7 @@
    "isbn": "9788449342752",
    "url": "https://www.casadellibro.com/libro-se-amable-contigo-mismo/9788449342752/16151006",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449342759",
    "temas": [
     "autoestima"
    ],
@@ -1075,6 +1107,7 @@
    "isbn": "9788411081696",
    "url": "https://www.casadellibro.com/libro-aceptacion-radical/9788411081696/16705657",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8411081699",
    "temas": [
     "autoestima",
     "perdon"
@@ -1098,6 +1131,7 @@
    "isbn": "9788411081948",
    "url": "https://www.casadellibro.com/libro-sanar-la-verguenza-que-nos-domina/9788411081948/18343286",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/841108194X",
    "temas": [
     "autoestima"
    ],
@@ -1120,6 +1154,7 @@
    "isbn": "9788449340635",
    "url": "https://www.casadellibro.com/libro-el-proceso-de-convertirse-en-persona/9788449340635/13485281",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449340632",
    "temas": [
     "autoestima"
    ],
@@ -1142,6 +1177,7 @@
    "isbn": "9788488540515",
    "url": "https://www.casadellibro.com/libro-adiccion-a-la-perfeccion/9788488540515/17742255",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8488540515",
    "temas": [
     "autoestima",
     "arquetipos"
@@ -1165,6 +1201,7 @@
    "isbn": "9788425451447",
    "url": "https://www.casadellibro.com/libro-la-sociedad-del-cansancio/9788425451447/15909131",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425451442",
    "temas": [
     "autoestima"
    ],
@@ -1187,6 +1224,7 @@
    "isbn": "9788497772648",
    "url": "https://www.casadellibro.com/libro-el-don-de-la-sensibilidad/9788497772648/1070925",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8497772644",
    "temas": [
     "autoestima"
    ],
@@ -1209,6 +1247,7 @@
    "isbn": "9788483461105",
    "url": "https://www.casadellibro.com/libro-el-camino-de-la-autodependencia/9788483461105/1076080",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8483461102",
    "temas": [
     "limites"
    ],
@@ -1231,6 +1270,7 @@
    "isbn": "9788411191999",
    "url": "https://www.planetadelibros.com/libro-liberate-de-la-codependencia/405369",
    "tienda": "Planeta de Libros",
+   "amazon": "https://www.amazon.es/dp/8411191990",
    "temas": [
     "limites"
    ],
@@ -1253,6 +1293,7 @@
    "isbn": "9788490707760",
    "url": "https://www.casadellibro.com/libro-las-mujeres-que-aman-demasiado/9788490707760/8703788",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8490707766",
    "temas": [
     "limites"
    ],
@@ -1275,6 +1316,7 @@
    "isbn": "9788408184164",
    "url": "https://www.casadellibro.com/libro-atrevete-a-no-gustar/9788408184164/6319985",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8408184164",
    "temas": [
     "limites"
    ],
@@ -1297,6 +1339,7 @@
    "isbn": "9788415053668",
    "url": "https://www.casadellibro.com/libro-comunicacion-no-violenta/9788415053668/4839325",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8415053665",
    "temas": [
     "limites"
    ],
@@ -1319,6 +1362,7 @@
    "isbn": "9791399105971",
    "url": "https://www.casadellibro.com/libro-en-el-reino-de-los-espiritus/9791399105971/18165852",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9791399105971",
    "temas": [
     "limites"
    ],
@@ -1341,6 +1385,7 @@
    "isbn": "9788425434600",
    "url": "https://www.casadellibro.com/libro-respirar-bajo-el-agua/9788425434600/2984377",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425434602",
    "temas": [
     "limites"
    ],
@@ -1363,6 +1408,7 @@
    "isbn": "9788484458296",
    "url": "https://www.casadellibro.com/libro-cuando-el-cuerpo-dice-no/9788484458296/11450553",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484458296",
    "temas": [
     "limites",
     "cuerpo"
@@ -1386,6 +1432,7 @@
    "isbn": "9788484459163",
    "url": "https://www.casadellibro.com/libro-la-danza-de-la-ira/9788484459163/12258838",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484459160",
    "temas": [
     "limites",
     "perdon"
@@ -1409,6 +1456,7 @@
    "isbn": "9788408200772",
    "url": "https://www.casadellibro.com/libro-la-ira/9788408200772/8520551",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8408200771",
    "temas": [
     "perdon"
    ],
@@ -1432,6 +1480,7 @@
    "isbn": "9788428811514",
    "url": "https://www.casadellibro.com/libro-el-regreso-del-hijo-prodigo/9788428811514/440631",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8428811512",
    "temas": [
     "perdon"
    ],
@@ -1454,6 +1503,7 @@
    "isbn": "9788492516902",
    "url": "https://www.casadellibro.com/libro-amar-lo-que-es/9788492516902/1485580",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8492516909",
    "temas": [
     "perdon"
    ],
@@ -1476,6 +1526,7 @@
    "isbn": "9788433960054",
    "url": "https://www.casadellibro.com/libro-expiacion/9788433960054/5891956",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8433960059",
    "temas": [
     "perdon",
     "novelas"
@@ -1499,6 +1550,7 @@
    "isbn": "9788491050063",
    "url": "https://www.casadellibro.com/libro-crimen-y-castigo/9788491050063/2549214",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/849105006X",
    "temas": [
     "perdon"
    ],
@@ -1521,6 +1573,7 @@
    "isbn": "9788419467201",
    "url": "https://www.casadellibro.com/libro-amarse-con-los-ojos-abiertos/9788419467201/14322984",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8419467200",
    "temas": [
     "pareja"
    ],
@@ -1543,6 +1596,7 @@
    "isbn": "9788449331893",
    "url": "https://www.casadellibro.com/libro-el-arte-de-amar/9788449331893/2744789",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449331897",
    "temas": [
     "pareja"
    ],
@@ -1565,6 +1619,7 @@
    "isbn": "9788423362028",
    "url": "https://www.casadellibro.com/libro-el-buen-amor-en-la-pareja/9788423362028/13083910",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8423362027",
    "temas": [
     "pareja"
    ],
@@ -1587,6 +1642,7 @@
    "isbn": "9788449337918",
    "url": "https://www.casadellibro.com/libro-todo-sobre-el-amor/9788449337918/12074289",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449337917",
    "temas": [
     "pareja"
    ],
@@ -1609,6 +1665,7 @@
    "isbn": "9788490655658",
    "url": "https://www.casadellibro.com/libro-abrazame-fuerte/9788490655658/9625203",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8490655650",
    "temas": [
     "pareja"
    ],
@@ -1631,6 +1688,7 @@
    "isbn": "9788410164215",
    "url": "https://www.casadellibro.com/libro-inteligencia-erotica/9788410164215/16493414",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8410164213",
    "temas": [
     "pareja"
    ],
@@ -1653,6 +1711,7 @@
    "isbn": "9788411192248",
    "url": "https://www.casadellibro.com/libro-el-dilema-de-la-pareja/9788411192248/16605764",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8411192245",
    "temas": [
     "pareja"
    ],
@@ -1675,6 +1734,7 @@
    "isbn": "9788472453517",
    "url": "https://www.casadellibro.com/libro-sobre-el-amor-y-la-soledad/9788472453517/516837",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8472453510",
    "temas": [
     "pareja",
     "soledad"
@@ -1698,6 +1758,7 @@
    "isbn": "9788416529940",
    "url": "https://www.casadellibro.com/libro-diario-de-una-soledad/9788416529940/12498908",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8416529949",
    "temas": [
     "soledad"
    ],
@@ -1720,6 +1781,7 @@
    "isbn": "9788494740701",
    "url": "https://www.casadellibro.com/libro-la-ciudad-solitaria/9788494740701/5869850",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8494740709",
    "temas": [
     "soledad"
    ],
@@ -1742,6 +1804,7 @@
    "isbn": "9788437638669",
    "url": "https://www.casadellibro.com/libro-cartas-a-lucilio/9788437638669/7259556",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8437638666",
    "temas": [
     "soledad"
    ],
@@ -1764,6 +1827,7 @@
    "isbn": "9788417971786",
    "url": "https://www.casadellibro.com/libro-el-amigo-del-desierto/9788417971786/11249109",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8417971785",
    "temas": [
     "soledad"
    ],
@@ -1786,6 +1850,7 @@
    "isbn": "9788416011445",
    "url": "https://www.casadellibro.com/libro-la-resistencia-intima/9788416011445/2511975",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8416011443",
    "temas": [
     "soledad"
    ],
@@ -1808,6 +1873,7 @@
    "isbn": "9788432147876",
    "url": "https://www.casadellibro.com/libro-los-cuatro-amores/9788432147876/5243571",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8432147877",
    "temas": [
     "soledad"
    ],
@@ -1830,6 +1896,7 @@
    "isbn": "9788425439797",
    "url": "https://www.casadellibro.com/libro-yo-y-tu/9788425439797/5422321",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425439795",
    "temas": [
     "soledad"
    ],
@@ -1852,6 +1919,7 @@
    "isbn": "9788432232558",
    "url": "https://www.casadellibro.com/libro-el-corazon-es-un-cazador-solitario/9788432232558/5342501",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8432232556",
    "temas": [
     "soledad",
     "novelas"
@@ -1875,6 +1943,7 @@
    "isbn": "9788467075823",
    "url": "https://www.casadellibro.com/libro-besame-mucho/9788467075823/16470907",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8467075821",
    "temas": [
     "crianza"
    ],
@@ -1897,6 +1966,7 @@
    "isbn": "9788425422690",
    "url": "https://www.casadellibro.com/libro-su-hijo-una-persona-competente/9788425422690/944671",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425422698",
    "temas": [
     "crianza"
    ],
@@ -1919,6 +1989,7 @@
    "isbn": "9788495496843",
    "url": "https://www.casadellibro.com/libro-ser-padres-conscientes/9788495496843/1971368",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8495496844",
    "temas": [
     "crianza"
    ],
@@ -1941,6 +2012,7 @@
    "isbn": "9788408141297",
    "url": "https://www.planetadelibros.com/libro-la-maternidad-y-el-encuentro-con-la-propia-sombra/196600",
    "tienda": "Planeta de Libros",
+   "amazon": "https://www.amazon.es/s?k=9788408141297",
    "temas": [
     "crianza"
    ],
@@ -1963,6 +2035,7 @@
    "isbn": "9788413147758",
    "url": "https://www.casadellibro.com/libro-padres-conscientes/9788413147758/14447488",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8413147751",
    "temas": [
     "crianza"
    ],
@@ -1985,6 +2058,7 @@
    "isbn": "9788495359667",
    "url": "https://www.casadellibro.com/libro-las-pequenas-virtudes/9788495359667/818344",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8495359669",
    "temas": [
     "crianza"
    ],
@@ -2007,6 +2081,7 @@
    "isbn": "9788490669679",
    "url": "https://www.casadellibro.com/libro-por-tu-propio-bien/9788490669679/12231133",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8490669678",
    "temas": [
     "crianza"
    ],
@@ -2029,6 +2104,7 @@
    "isbn": "9788408184188",
    "url": "https://www.casadellibro.com/libro-miedo/9788408184188/6319984",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9788408184188",
    "temas": [
     "ansiedad"
    ],
@@ -2051,6 +2127,7 @@
    "isbn": "9788449336409",
    "url": "https://www.casadellibro.com/libro-los-lugares-que-te-asustan/9788449336409/10044177",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449336406",
    "temas": [
     "ansiedad"
    ],
@@ -2073,6 +2150,7 @@
    "isbn": "9788472452800",
    "url": "https://www.editorialkairos.com/catalogo/p/la-sabiduria-de-la-inseguridad",
    "tienda": "Editorial Kairós",
+   "amazon": "https://www.amazon.es/dp/8472452808",
    "temas": [
     "ansiedad"
    ],
@@ -2095,6 +2173,7 @@
    "isbn": "9788484454892",
    "url": "https://www.casadellibro.com/libro-sobre-el-miedo/9788484454892/2119635",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484454894",
    "temas": [
     "ansiedad"
    ],
@@ -2117,6 +2196,7 @@
    "isbn": "9788484455110",
    "url": "https://www.casadellibro.com/libro-la-liberacion-del-alma/9788484455110/2282170",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484455114",
    "temas": [
     "ansiedad"
    ],
@@ -2139,6 +2219,7 @@
    "isbn": "9788499884905",
    "url": "https://www.casadellibro.com/libro-vivir-con-plenitud-las-crisis/9788499884905/2945973",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8499884903",
    "temas": [
     "ansiedad",
     "cuerpo"
@@ -2162,6 +2243,7 @@
    "isbn": "9788412475234",
    "url": "https://www.casadellibro.com/libro-anclados/9788412475234/13049292",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8412475232",
    "temas": [
     "ansiedad",
     "cuerpo"
@@ -2185,6 +2267,7 @@
    "isbn": "9788478089703",
    "url": "https://www.casadellibro.com/libro-la-mas-profunda-aceptacion/9788478089703/2321289",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8478089705",
    "temas": [
     "ansiedad",
     "tristeza",
@@ -2209,6 +2292,7 @@
    "isbn": "9788411082341",
    "url": "https://www.casadellibro.com/libro-cuando-todo-se-derrumba/9788411082341/18214460",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8411082342",
    "temas": [
     "tristeza"
    ],
@@ -2231,6 +2315,7 @@
    "isbn": "9788428814171",
    "url": "https://www.casadellibro.com/libro-la-voz-interior-del-amor/9788428814171/567810",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8428814171",
    "temas": [
     "tristeza"
    ],
@@ -2253,6 +2338,7 @@
    "isbn": "9788417694982",
    "url": "https://www.casadellibro.com/libro-las-noches-oscuras-del-alma/9788417694982/13507803",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8417694986",
    "temas": [
     "tristeza"
    ],
@@ -2275,6 +2361,7 @@
    "isbn": "9788491041870",
    "url": "https://www.casadellibro.com/libro-la-consolacion-de-la-filosofia/9788491041870/2662751",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8491041877",
    "temas": [
     "tristeza"
    ],
@@ -2297,6 +2384,7 @@
    "isbn": "9788491053705",
    "url": "https://www.casadellibro.com/libro-en-una-noche-oscura/9788491053705/6216629",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8491053700",
    "temas": [
     "tristeza",
     "poesia"
@@ -2320,6 +2408,7 @@
    "isbn": "9788420609102",
    "url": "https://www.casadellibro.com/libro-cartas-a-un-joven-poeta/9788420609102/2029345",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8420609102",
    "temas": [
     "tristeza",
     "sentido"
@@ -2343,6 +2432,7 @@
    "isbn": "9788467036633",
    "url": "https://www.casadellibro.com/libro-en-las-orillas-del-sar/9788467036633/1852324",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9788467036633",
    "temas": [
     "tristeza",
     "poesia"
@@ -2366,6 +2456,7 @@
    "isbn": "9788425340444",
    "url": "https://www.casadellibro.com/libro-el-camino-de-las-lagrimas/9788425340444/1073824",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425340446",
    "temas": [
     "duelo"
    ],
@@ -2388,6 +2479,7 @@
    "isbn": "9788419164865",
    "url": "https://www.casadellibro.com/libro-sobre-el-duelo-y-el-dolor/9788419164865/14163295",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8419164860",
    "temas": [
     "duelo"
    ],
@@ -2410,6 +2502,7 @@
    "isbn": "9788449341571",
    "url": "https://www.casadellibro.com/libro-el-mensaje-de-las-lagrimas/9788449341571/14163357",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449341574",
    "temas": [
     "duelo"
    ],
@@ -2432,6 +2525,7 @@
    "isbn": "9788466374651",
    "url": "https://www.casadellibro.com/libro-el-ano-del-pensamiento-magico/9788466374651/15952204",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8466374655",
    "temas": [
     "duelo"
    ],
@@ -2454,6 +2548,7 @@
    "isbn": "9788433960023",
    "url": "https://www.casadellibro.com/libro-niveles-de-vida/9788433960023/5610853",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8433960024",
    "temas": [
     "duelo"
    ],
@@ -2476,6 +2571,7 @@
    "isbn": "9788425453007",
    "url": "https://www.casadellibro.com/libro-la-perdida-ambigua/9788425453007/17498695",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425453003",
    "temas": [
     "duelo"
    ],
@@ -2499,6 +2595,7 @@
    "isbn": "9788419261762",
    "url": "https://www.casadellibro.com/libro-fe-esperanza-y-carniceria/9788419261762/14518174",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8419261769",
    "temas": [
     "duelo"
    ],
@@ -2521,6 +2618,7 @@
    "isbn": "9788439741503",
    "url": "https://www.casadellibro.com/libro-el-duelo-es-esa-cosa-con/9788439741503/13485699",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8439741502",
    "temas": [
     "duelo"
    ],
@@ -2543,6 +2641,7 @@
    "isbn": "9788419996275",
    "url": "https://www.casadellibro.com/libro-los-ninos-y-la-muerte/9788419996275/15961256",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8419996270",
    "temas": [
     "duelo"
    ],
@@ -2565,6 +2664,7 @@
    "isbn": "9788433929150",
    "url": "https://www.casadellibro.com/libro-gratitud/9788433929150/16900607",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8433929151",
    "temas": [
     "muerte"
    ],
@@ -2587,6 +2687,7 @@
    "isbn": "9788412725957",
    "url": "https://www.casadellibro.com/libro-las-cinco-invitaciones/9788412725957/15988555",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8412725956",
    "temas": [
     "muerte"
    ],
@@ -2609,6 +2710,7 @@
    "isbn": "9788496581104",
    "url": "https://www.casadellibro.com/libro-la-rueda-de-la-vida/9788496581104/1066247",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8496581101",
    "temas": [
     "muerte"
    ],
@@ -2631,6 +2733,7 @@
    "isbn": "9788410021877",
    "url": "https://www.casadellibro.com/libro-el-nino-que-se-enfado-con/9788410021877/15756072",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8410021870",
    "temas": [
     "muerte"
    ],
@@ -2653,6 +2756,7 @@
    "isbn": "9788423360277",
    "url": "https://www.casadellibro.com/libro-mirar-al-sol/9788423360277/12461071",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/842336027X",
    "temas": [
     "muerte"
    ],
@@ -2675,6 +2779,7 @@
    "isbn": "9788491056218",
    "url": "https://www.casadellibro.com/libro-la-muerte-de-ivan-ilich/9788491056218/17955779",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8491056211",
    "temas": [
     "muerte",
     "novelas"
@@ -2698,6 +2803,7 @@
    "isbn": "9788499886671",
    "url": "https://www.casadellibro.com/libro-estar-con-los-que-mueren/9788499886671/9072171",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8499886671",
    "temas": [
     "muerte"
    ],
@@ -2720,6 +2826,7 @@
    "isbn": "9788494479847",
    "url": "https://www.casadellibro.com/libro-quien-muere/9788494479847/6380594",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8494479849",
    "temas": [
     "muerte"
    ],
@@ -2742,6 +2849,7 @@
    "isbn": "9788449329876",
    "url": "https://www.casadellibro.com/libro-autoconciencia-por-el-movimiento/9788449329876/2265467",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449329876",
    "temas": [
     "cuerpo"
    ],
@@ -2764,6 +2872,7 @@
    "isbn": "9788483467800",
    "url": "https://www.casadellibro.com/libro-la-enfermedad-y-sus-metaforas/9788483467800/1219194",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8483467801",
    "temas": [
     "cuerpo"
    ],
@@ -2786,6 +2895,7 @@
    "isbn": "9788499883731",
    "url": "https://www.casadellibro.com/libro-vivir-bien-con-el-dolor-y/9788499883731/2296637",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8499883737",
    "temas": [
     "cuerpo"
    ],
@@ -2808,6 +2918,7 @@
    "isbn": "9788472452657",
    "url": "https://www.casadellibro.com/libro-encuentro-con-la-sombra/9788472452657/216180",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8472452654",
    "temas": [
     "sombra"
    ],
@@ -2830,6 +2941,7 @@
    "isbn": "9788449344251",
    "url": "https://www.casadellibro.com/libro-el-hombre-y-sus-simbolos/9788449344251/17086598",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8449344255",
    "temas": [
     "sombra"
    ],
@@ -2852,6 +2964,7 @@
    "isbn": "9788432238734",
    "url": "https://www.casadellibro.com/libro-recuerdos-suenos-pensamientos/9788432238734/12231079",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8432238732",
    "temas": [
     "sombra"
    ],
@@ -2874,6 +2987,7 @@
    "isbn": "9788418714580",
    "url": "https://www.casadellibro.com/libro-el-cuidado-del-alma/9788418714580/16004704",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8418714581",
    "temas": [
     "sombra"
    ],
@@ -2896,6 +3010,7 @@
    "isbn": "9788494444593",
    "url": "https://www.casadellibro.com/libro-el-poder-del-mito/9788494444593/2913317",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/849444459X",
    "temas": [
     "sombra"
    ],
@@ -2918,6 +3033,7 @@
    "isbn": "9788412213003",
    "url": "https://www.casadellibro.com/libro-el-heroe-de-las-mil-caras/9788412213003/11804209",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8412213009",
    "temas": [
     "sombra"
    ],
@@ -2940,6 +3056,7 @@
    "isbn": "9788420674360",
    "url": "https://www.marcialpons.es/libros/demian/9788420674360/",
    "tienda": "Marcial Pons",
+   "amazon": "https://www.amazon.es/dp/8420674362",
    "temas": [
     "sombra",
     "novelas"
@@ -2963,6 +3080,7 @@
    "isbn": "9788445012093",
    "url": "https://www.casadellibro.com/libro-un-mago-de-terramar/9788445012093/12628147",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8445012096",
    "temas": [
     "sombra",
     "novelas"
@@ -2986,6 +3104,7 @@
    "isbn": "9788413141213",
    "url": "https://www.casadellibro.com/libro-mujeres-que-corren-con-los-lobos/9788413141213/11212609",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8413141214",
    "temas": [
     "arquetipos"
    ],
@@ -3008,6 +3127,7 @@
    "isbn": "9788499087689",
    "url": "https://www.casadellibro.com/libro-las-diosas-de-cada-mujer/9788499087689/1775235",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/849908768X",
    "temas": [
     "arquetipos"
    ],
@@ -3030,6 +3150,7 @@
    "isbn": "9788499088754",
    "url": "https://www.casadellibro.com/libro-los-dioses-de-cada-hombre/9788499088754/1840642",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8499088759",
    "temas": [
     "arquetipos"
    ],
@@ -3052,6 +3173,7 @@
    "isbn": "9788411080637",
    "url": "https://www.casadellibro.com/libro-iron-john/9788411080637/14495078",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8411080633",
    "temas": [
     "arquetipos"
    ],
@@ -3074,6 +3196,7 @@
    "isbn": "9788472456198",
    "url": "https://www.casadellibro.com/libro-el-puer-aeternus/9788472456198/1091512",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8472456196",
    "temas": [
     "arquetipos"
    ],
@@ -3096,6 +3219,7 @@
    "isbn": "9788418684401",
    "url": "https://www.casadellibro.com/libro-el-deseo-de-cambiar/9788418684401/12631979",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8418684402",
    "temas": [
     "arquetipos"
    ],
@@ -3118,6 +3242,7 @@
    "isbn": "9788425432026",
    "url": "https://www.casadellibro.com/libro-el-hombre-en-busca-de-sentido/9788425432026/2742385",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425432022",
    "temas": [
     "sentido"
    ],
@@ -3140,6 +3265,7 @@
    "isbn": "9788427708044",
    "url": "https://www.casadellibro.com/libro-la-mitad-de-la-vida-como/9788427708044/92190",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8427708041",
    "temas": [
     "sentido"
    ],
@@ -3162,6 +3288,7 @@
    "isbn": "9789681601713",
    "url": "https://www.casadellibro.com/libro-tener-o-ser/9789681601713/483271",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/9681601718",
    "temas": [
     "sentido"
    ],
@@ -3184,6 +3311,7 @@
    "isbn": "9788499880273",
    "url": "https://www.casadellibro.com/libro-la-sabiduria-recobrada/9788499880273/1947484",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8499880274",
    "temas": [
     "sentido"
    ],
@@ -3206,6 +3334,7 @@
    "isbn": "9788408267362",
    "url": "https://www.casadellibro.com/libro-cuatro-mil-semanas/9788408267362/13306784",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8408267361",
    "temas": [
     "sentido"
    ],
@@ -3228,6 +3357,7 @@
    "isbn": "9788423346172",
    "url": "https://www.casadellibro.com/libro-el-dia-que-nietzsche-lloro/9788423346172/2192880",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/842334617X",
    "temas": [
     "sentido",
     "novelas"
@@ -3251,6 +3381,7 @@
    "isbn": "9788499899855",
    "url": "https://www.casadellibro.com/libro-siddhartha/9788499899855/1998669",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8499899854",
    "temas": [
     "sentido",
     "novelas"
@@ -3274,6 +3405,7 @@
    "isbn": "9788417971717",
    "url": "https://www.casadellibro.com/libro-biografia-del-silencio/9788417971717/11249106",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8417971718",
    "temas": [
     "presencia"
    ],
@@ -3296,6 +3428,7 @@
    "isbn": "9788408180753",
    "url": "https://www.casadellibro.com/libro-el-milagro-de-mindfulness/9788408180753/9660467",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8408180754",
    "temas": [
     "presencia"
    ],
@@ -3318,6 +3451,7 @@
    "isbn": "9788484452065",
    "url": "https://www.casadellibro.com/libro-el-poder-del-ahora/9788484452065/1159328",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484452069",
    "temas": [
     "presencia"
    ],
@@ -3340,6 +3474,7 @@
    "isbn": "9788483464113",
    "url": "https://www.casadellibro.com/libro-un-nuevo-mundo-ahora/9788483464113/1150110",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/848346411X",
    "temas": [
     "presencia"
    ],
@@ -3362,6 +3497,7 @@
    "isbn": "9788484453536",
    "url": "https://www.polifemo.com/libros/despierta-los-peligros-y-las-posibilidades-de-la-realidad/132964/",
    "tienda": "Polifemo",
+   "amazon": "https://www.amazon.es/dp/8484453537",
    "temas": [
     "presencia"
    ],
@@ -3384,6 +3520,7 @@
    "isbn": "9788484454311",
    "url": "https://www.casadellibro.com/libro-mente-zen-mente-de-principiante/9788484454311/1989497",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484454312",
    "temas": [
     "presencia"
    ],
@@ -3406,6 +3543,7 @@
    "isbn": "9788487403323",
    "url": "https://www.casadellibro.com/libro-camino-con-corazon/9788487403323/595780",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8487403328",
    "temas": [
     "presencia"
    ],
@@ -3428,6 +3566,7 @@
    "isbn": "9788499087467",
    "url": "https://www.casadellibro.com/libro-la-libertad-primera-y-ultima/9788499087467/1878006",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8499087469",
    "temas": [
     "presencia"
    ],
@@ -3450,6 +3589,7 @@
    "isbn": "9788472452787",
    "url": "https://www.casadellibro.com/libro-la-conciencia-sin-fronteras/9788472452787/392720",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8472452786",
    "temas": [
     "espiritualidad"
    ],
@@ -3472,6 +3612,7 @@
    "isbn": "9788494586804",
    "url": "https://www.casadellibro.com/libro-ser/9788494586804/3384201",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8494586807",
    "temas": [
     "espiritualidad"
    ],
@@ -3495,6 +3636,7 @@
    "isbn": "9788411213011",
    "url": "https://www.casadellibro.com/libro-la-sabiduria-del-corazon/9788411213011/16527864",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8411213013",
    "temas": [
     "espiritualidad"
    ],
@@ -3517,6 +3659,7 @@
    "isbn": "9788487403187",
    "url": "https://www.casadellibro.com/libro-la-tormentosa-busqueda-del-ser/9788487403187/478911",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8487403182",
    "temas": [
     "espiritualidad"
    ],
@@ -3539,6 +3682,7 @@
    "isbn": "9788433016713",
    "url": "https://www.casadellibro.com/libro-la-ola-es-el-mar/9788433016713/814561",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8433016717",
    "temas": [
     "espiritualidad"
    ],
@@ -3561,6 +3705,7 @@
    "isbn": "9788425427015",
    "url": "https://www.casadellibro.com/libro-el-cristo-interior/9788425427015/1769626",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8425427010",
    "temas": [
     "espiritualidad"
    ],
@@ -3583,6 +3728,7 @@
    "isbn": "9788478087686",
    "url": "https://www.casadellibro.com/libro-el-final-de-tu-mundo/9788478087686/1866174",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8478087680",
    "temas": [
     "espiritualidad"
    ],
@@ -3605,6 +3751,7 @@
    "isbn": "9788472457607",
    "url": "https://www.casadellibro.com/libro-con-los-ojos-bien-abiertos/9788472457607/1814274",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9788472457607",
    "temas": [
     "espiritualidad"
    ],
@@ -3627,6 +3774,7 @@
    "isbn": "9788413624389",
    "url": "https://www.casadellibro.com/libro-walden/9788413624389/12453558",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/841362438X",
    "temas": [
     "naturaleza"
    ],
@@ -3649,6 +3797,7 @@
    "isbn": "9788412281743",
    "url": "https://www.casadellibro.com/libro-una-trenza-de-hierba-sagrada/9788412281743/12183814",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8412281748",
    "temas": [
     "naturaleza"
    ],
@@ -3671,6 +3820,7 @@
    "isbn": "9788416544967",
    "url": "https://www.casadellibro.com/libro-la-montana-viva/9788416544967/9135260",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8416544964",
    "temas": [
     "naturaleza"
    ],
@@ -3693,6 +3843,7 @@
    "isbn": "9788426431943",
    "url": "https://www.casadellibro.com/libro-devociones/9788426431943/16561928",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8426431941",
    "temas": [
     "naturaleza",
     "poesia"
@@ -3716,6 +3867,7 @@
    "isbn": "9788467019766",
    "url": "https://www.casadellibro.com/libro-platero-y-yo/9788467019766/2079375",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/846701976X",
    "temas": [
     "naturaleza"
    ],
@@ -3738,6 +3890,7 @@
    "isbn": "9788498381498",
    "url": "https://www.casadellibro.com/libro-el-principito/9788498381498/1177913",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8498381495",
    "temas": [
     "novelas"
    ],
@@ -3760,6 +3913,7 @@
    "isbn": "9788420482767",
    "url": "https://www.casadellibro.com/libro-momo/9788420482767/2557270",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8420482765",
    "temas": [
     "novelas"
    ],
@@ -3782,6 +3936,7 @@
    "isbn": "9788419688460",
    "url": "https://www.casadellibro.com/libro-la-historia-interminable/9788419688460/15855588",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8419688460",
    "temas": [
     "novelas"
    ],
@@ -3804,6 +3959,7 @@
    "isbn": "9788417263461",
    "url": "https://www.casadellibro.com/libro-stoner/9788417263461/7873236",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8417263462",
    "temas": [
     "novelas"
    ],
@@ -3826,6 +3982,7 @@
    "isbn": "9791388236761",
    "url": "https://www.marcialpons.es/libros/gilead/9791388236761/",
    "tienda": "Marcial Pons",
+   "amazon": "https://www.amazon.es/s?k=9791388236761",
    "temas": [
     "novelas"
    ],
@@ -3848,6 +4005,7 @@
    "isbn": "9788435018395",
    "url": "https://www.casadellibro.com/libro-memorias-de-adriano/9788435018395/1255374",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8435018393",
    "temas": [
     "novelas"
    ],
@@ -3870,6 +4028,7 @@
    "isbn": "9788491050056",
    "url": "https://www.casadellibro.com/libro-los-hermanos-karamazov/9788491050056/2549211",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8491050051",
    "temas": [
     "novelas"
    ],
@@ -3892,6 +4051,7 @@
    "isbn": "9788466352550",
    "url": "https://www.casadellibro.com/libro-dejame-que-te-cuente/9788466352550/11212643",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8466352554",
    "temas": [
     "novelas"
    ],
@@ -3914,6 +4074,7 @@
    "isbn": "9788429324686",
    "url": "https://www.casadellibro.com/libro-el-canto-del-pajaro/9788429324686/2582745",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8429324682",
    "temas": [
     "novelas"
    ],
@@ -3936,6 +4097,7 @@
    "isbn": "9788432320767",
    "url": "https://www.casadellibro.com/libro-el-libro-de-los-abrazos/9788432320767/14363132",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8432320765",
    "temas": [
     "novelas"
    ],
@@ -3958,6 +4120,7 @@
    "isbn": "9788408278627",
    "url": "https://www.casadellibro.com/libro-tao-te-ching/9788408278627/13940291",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8408278622",
    "temas": [
     "poesia"
    ],
@@ -3980,6 +4143,7 @@
    "isbn": "9791387597078",
    "url": "https://www.casadellibro.com/libro-dhammapada/9791387597078/17460147",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9791387597078",
    "temas": [
     "poesia"
    ],
@@ -4002,6 +4166,7 @@
    "isbn": "9788491050704",
    "url": "https://www.casadellibro.com/libro-bhagavad-gita/9788491050704/2623937",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8491050701",
    "temas": [
     "poesia"
    ],
@@ -4024,6 +4189,7 @@
    "isbn": "9788441440272",
    "url": "https://www.casadellibro.com/libro-meditaciones/9788441440272/11799350",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8441440271",
    "temas": [
     "poesia"
    ],
@@ -4046,6 +4212,7 @@
    "isbn": "9788418223426",
    "url": "https://www.marcialpons.es/libros/rumi/9788418223426/",
    "tienda": "Marcial Pons",
+   "amazon": "https://www.amazon.es/dp/8418223421",
    "temas": [
     "poesia"
    ],
@@ -4068,6 +4235,7 @@
    "isbn": "9788411191296",
    "url": "https://www.casadellibro.com/libro-el-profeta/9788411191296/14434168",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/841119129X",
    "temas": [
     "poesia"
    ],
@@ -4090,6 +4258,7 @@
    "isbn": "9788427152090",
    "url": "https://www.casadellibro.com/libro-gitanjali/9788427152090/18579344",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8427152094",
    "temas": [
     "poesia"
    ],
@@ -4112,6 +4281,7 @@
    "isbn": "9788417532307",
    "url": "https://www.casadellibro.com/libro-el-libro-de-horas/9788417532307/11364597",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8417532307",
    "temas": [
     "poesia"
    ],
@@ -4134,6 +4304,7 @@
    "isbn": "9788437608662",
    "url": "https://www.casadellibro.com/libro-campos-de-castilla/9788437608662/297330",
    "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/843760866X",
    "temas": [
     "poesia"
    ],
@@ -4146,6 +4317,147 @@
    "desp": false,
    "para": "Para quien quiere caminar con Machado por los paisajes, el paso del tiempo y las pérdidas, en versos sencillos y hondos.",
    "texto": "Uno de los libros de poesía más queridos en español. Antonio Machado escribe sobre los paisajes de Soria y de Castilla, sobre España y sobre el paso del tiempo, y dedica algunos de sus poemas más hermosos a su mujer, Leonor. Aquí están también los «Proverbios y cantares», con el famoso «caminante, no hay camino». Se abre por cualquier página y basta un poema."
+  },
+  {
+   "id": "aa2bde5ecc",
+   "t": "La vía del no apego",
+   "st": "La práctica de la visión profunda",
+   "a": "V. R. Dhiravamsa",
+   "ed": "La Liebre de Marzo",
+   "isbn": "9788487403033",
+   "url": "https://casadellibro.com/libro-la-via-del-no-apego-la-practica-de-la-vision-profunda/9788487403033/174067",
+   "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8487403034",
+   "temas": [
+    "presencia"
+   ],
+   "tp": "presencia",
+   "m": "Contemplativa",
+   "lec": "Media",
+   "h": 4,
+   "tipo": "Con ejercicios y prácticas",
+   "len": "Espiritual",
+   "desp": false,
+   "para": "Para quien ya medita o quiere empezar y busca un maestro claro que le enseñe a observar sin agarrarse ni rechazar.",
+   "texto": "Dhiravamsa fue monje budista en Tailandia y enseñó después meditación en Occidente. Aquí explica la visión profunda, la práctica de mirar con calma lo que aparece en el cuerpo y en la mente, y cómo esa mirada va soltando poco a poco el apego, que es lo que más nos hace sufrir. Es un libro de práctica, con un lenguaje claro, para leer despacio y volver a él durante años."
+  },
+  {
+   "id": "f410adb716",
+   "t": "El silencio habla",
+   "st": "",
+   "a": "Eckhart Tolle",
+   "ed": "Gaia",
+   "isbn": "9788484452737",
+   "url": "https://casadellibro.com/libro-el-silencio-habla/9788484452737/1483153",
+   "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8484452735",
+   "temas": [
+    "presencia"
+   ],
+   "tp": "presencia",
+   "m": "Transpersonal",
+   "lec": "Sencilla",
+   "h": 3,
+   "tipo": "Para comprender",
+   "len": "Espiritual",
+   "desp": false,
+   "para": "Para quien quiere un libro que se pueda abrir por cualquier página y leer un fragmento breve, con calma, sin prisa por terminarlo.",
+   "texto": "Una selección de pasajes cortos de Eckhart Tolle sobre estar presente, el silencio y el espacio que hay detrás del pensamiento. No es un libro para leer de corrido, sino para leer una página y quedarse un rato con ella. Sirve de compañía a quien ya conoce «El poder del ahora» y quiere seguir con algo más ligero y más contemplativo."
+  },
+  {
+   "id": "bea65ca67a",
+   "t": "Exploraciones psicodélicas para la transformación colectiva de la conciencia",
+   "st": "",
+   "a": "Claudio Naranjo",
+   "ed": "La Llave",
+   "isbn": "9788416145263",
+   "url": "https://casadellibro.com/libro-exploraciones-psicodelicas-para-la-transformacion-colectiva-de-la-conciencia/9788416145263/3102200",
+   "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/dp/8416145261",
+   "temas": [
+    "espiritualidad"
+   ],
+   "tp": "espiritualidad",
+   "m": "Transpersonal",
+   "lec": "Media",
+   "h": 4,
+   "tipo": "Para comprender",
+   "len": "Espiritual",
+   "desp": false,
+   "para": "Para quien se interesa por el lugar de las plantas y las sustancias psicodélicas en la terapia y en la búsqueda espiritual, y quiere leerlo de la mano de alguien con mucha experiencia clínica.",
+   "texto": "Claudio Naranjo, psiquiatra chileno y uno de los grandes nombres de la psicología humanista y transpersonal, reflexiona aquí sobre el potencial terapéutico y espiritual de las sustancias psicodélicas, y sobre lo que podrían aportar a una transformación más amplia de la conciencia. Es un libro de ideas, escrito con hondura y sin simplificar, para leer con criterio propio.",
+   "aviso": "Habla de sustancias psicodélicas y de su uso terapéutico. Es una lectura para comprender el tema, no una invitación a probarlas."
+  },
+  {
+   "id": "2570d66a42",
+   "t": "Budismo zen y psicoanálisis",
+   "st": "",
+   "a": "D. T. Suzuki y Erich Fromm",
+   "ed": "Fondo de Cultura Económica",
+   "isbn": "9789681606244",
+   "url": "https://www.casadellibro.com/libro-budismo-zen-y-psicoanalisis/9789681606244/178930",
+   "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9789681606244",
+   "temas": [
+    "presencia"
+   ],
+   "tp": "presencia",
+   "m": "Contemplativa",
+   "lec": "Media",
+   "h": 4,
+   "tipo": "Para comprender",
+   "len": "Espiritual",
+   "desp": false,
+   "para": "Para quien vive entre la psicología y la contemplación y se pregunta cómo se encuentran el zen y la mirada psicoanalítica.",
+   "texto": "Nace del encuentro entre el maestro zen D. T. Suzuki y el psicoanalista Erich Fromm, y de un diálogo entre Oriente y Occidente sobre qué significa conocerse, liberarse y estar despierto. Suzuki explica el zen con sencillez, y Fromm lo pone en conversación con la psicología profunda. Es un clásico breve, algo denso en algunos pasajes, que recompensa una lectura sin prisa."
+  },
+  {
+   "id": "f2bf415047",
+   "t": "Ami, el niño de las estrellas",
+   "st": "",
+   "a": "Enrique Barrios",
+   "ed": "Sirio",
+   "isbn": "9788478085798",
+   "url": "https://www.casadellibro.com/libro-ami-el-nino-de-las-estrellas/9788478085798/1191349",
+   "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9788478085798",
+   "temas": [
+    "novelas"
+   ],
+   "tp": "novelas",
+   "m": "Literatura",
+   "lec": "Sencilla",
+   "h": 2,
+   "tipo": "Relato",
+   "len": "Espiritual",
+   "desp": false,
+   "para": "Para quien quiere una historia sencilla y tierna, de tono espiritual, que hable al niño o la niña que fue.",
+   "texto": "Un niño, Pedro, conoce una noche de verano en la playa a Ami, un niño de otro mundo, y a través de sus conversaciones se habla del amor, de la bondad y de cómo cuidar la vida. Se lee en pocas horas. Su tono es ingenuo y su lenguaje, espiritual y cósmico, así que va mejor a quien lo recibe como un cuento que a quien busca rigor.",
+   "aviso": "Agotado en la editorial; se encuentra en otros vendedores."
+  },
+  {
+   "id": "47121e19e7",
+   "t": "A la sombra del manzano rosal",
+   "st": "El budismo explicado a los niños",
+   "a": "Thich Nhat Hanh",
+   "ed": "Oniro",
+   "isbn": "9788497540797",
+   "url": "https://www.casadellibro.com/libro-a-la-sombra-del-manzano-rosal-el-budismo-explicado-a-los-ninos/9788497540797/923467",
+   "tienda": "Casa del Libro",
+   "amazon": "https://www.amazon.es/s?k=9788497540797",
+   "temas": [
+    "presencia",
+    "crianza"
+   ],
+   "tp": "presencia",
+   "m": "Contemplativa",
+   "lec": "Sencilla",
+   "h": 3,
+   "tipo": "Para comprender",
+   "len": "Espiritual",
+   "desp": false,
+   "para": "Para quien quiere acercarse al budismo con palabras sencillas, o compartir con un niño algo de calma y de atención.",
+   "texto": "Thich Nhat Hanh, monje vietnamita y maestro de la atención plena, cuenta el budismo con la claridad de quien habla a los niños: respirar, mirar con calma, cuidar del otro. Por eso también es una buena puerta de entrada para los adultos que no han leído nunca nada sobre el tema. Es breve, amable y sin jerga."
   }
  ]
 }

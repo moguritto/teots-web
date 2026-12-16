@@ -23,6 +23,9 @@
 .tomo{position:relative;isolation:isolate;container-type:inline-size;display:flex;flex-direction:column;aspect-ratio:2/3;overflow:hidden;border-radius:.2rem .4rem .4rem .2rem;background:var(--g,#d5d0e2);color:var(--tinta);text-decoration:none;box-shadow:0 18px 34px -22px rgba(18,17,32,.7),inset 0 0 0 1px rgba(30,27,51,.1)}
 .tomo::before{content:"";position:absolute;z-index:-1;left:var(--x,50%);bottom:0;width:var(--d,90%);aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.46);transform:translate(-50%,58%);transition:transform .8s var(--sale)}
 .tomo::after{content:"";position:absolute;z-index:-1;inset:0 auto 0 0;width:5%;background:linear-gradient(90deg,rgba(30,27,51,.2),rgba(30,27,51,.04) 70%,transparent)}
+.tomo .t-foto{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:cover;background:var(--g,#d5d0e2)}
+.tomo.con-foto::before{display:none}
+.tomo.con-foto::after{z-index:2;pointer-events:none;width:7%;background:linear-gradient(90deg,rgba(18,17,32,.28),rgba(18,17,32,.06) 55%,transparent)}
 /* los márgenes van en los textos y en cqw (ancho de la tapa): un relleno en % mediría al padre */
 .t-autor{padding:.9rem .8rem 0 1rem;padding:11cqw 10cqw 0 13cqw;font:500 .74rem/1.25 var(--sans);font-size:clamp(.6rem,6.6cqw,.9rem);letter-spacing:.01em}
 .t-titulo{padding:.4rem .8rem 0 1rem;padding:4cqw 10cqw 0 13cqw;font:400 1.05rem/1.1 var(--serif);font-size:clamp(.9rem,12.4cqw,1.9rem);letter-spacing:-.014em;text-wrap:balance;overflow-wrap:break-word}
@@ -188,6 +191,7 @@ html:not(.js) :is(.b-filtros,.b-abre,.b-barra,.b-estado,.b-mas){display:none}
 .l-lado h2{font:500 1.0625rem/1.2 var(--sans)}
 .l-lado h2+*{margin-top:1rem}
 .l-lado .boton{width:100%}
+.l-lado .boton+.boton{margin-top:.7rem}
 .l-lado .menor{margin-top:.9rem;font:400 var(--t-menor)/1.5 var(--sans);color:var(--tinta-suave)}
 .l-ficha{margin:2.4rem 0 0;border-top:1px solid var(--tinta)}
 .l-ficha>div{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:1rem;align-items:baseline;padding:.62rem 0;border-bottom:1px solid var(--linea)}

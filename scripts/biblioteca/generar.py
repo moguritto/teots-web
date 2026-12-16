@@ -22,7 +22,7 @@ sys.path.insert(0, AQUI)
 import maqueta as M
 
 esc = M.esc
-V = '20261216a'          # versión de biblioteca.css y biblioteca.js
+V = '20261216b'          # versión de biblioteca.css y biblioteca.js
 MARCA = 'data-bib="libro"'  # distingue las fichas que escribe este guion
 RESERVADAS = {'ver-y-escuchar', 'apoyos'}
 
@@ -105,10 +105,20 @@ def prepara():
     return orden
 
 
+IMG_PRE = ''   # prefijo hasta docs/biblioteca/ de la página que se escribe ('' en el índice, '../' en una ficha)
+
+
+def tiene_foto(b):
+    return os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'docs', 'biblioteca', 'portadas', b['isbn'] + '.jpg'))
+
+
 def tomo(b, href=None, cls='', oculto=False):
-    c = ' '.join(x for x in ['tomo', 'g-' + b['_g'], b['_tam'], cls] if x)
+    foto = tiene_foto(b)
+    c = ' '.join(x for x in ['tomo', 'g-' + b['_g'], b['_tam'], 'con-foto' if foto else '', cls] if x)
     st = '--x:%d%%;--d:%d%%' % (b['_x'], b['_d'])
     dentro = '<span class="t-autor">%s</span><span class="t-titulo">%s</span>' % (esc(b['a']), esc(b['t']))
+    if foto:   # la tapa dibujada queda debajo y se ve si la imagen no carga
+        dentro = '<img class="t-foto" src="%sportadas/%s.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">' % (IMG_PRE, b['isbn']) + dentro
     if href and not oculto:
         return '<a class="%s" href="%s" style="%s">%s</a>' % (c, href, st, dentro)
     return '<span class="%s" style="%s" aria-hidden="true">%s</span>' % (c, st, dentro)
@@ -213,6 +223,8 @@ def estante(href, titulo, texto, img=None, alt='', dim=(1100, 433), figura=None)
 
 
 def portada_libros(orden):
+    global IMG_PRE
+    IMG_PRE = ''
     n = len(D['libros'])
     rutas = []
     for r in D['rutas']:
@@ -363,6 +375,8 @@ def portada_libros(orden):
 
 
 def ficha_libro(b):
+    global IMG_PRE
+    IMG_PRE = '../'
     tema = TEMA[b['tp']]
     etqs = ''.join('<li><a class="g-%s" href="../?tema=%s#catalogo">%s</a></li>' % (TEMA[t]['g'], t, esc(TEMA[t]['n'])) for t in b['_temas'])
     etqs += '<li><a href="../?mirada=%s#catalogo">Mirada %s</a></li>' % (b['_m'], esc(b['m'][0].lower() + b['m'][1:]))
@@ -407,7 +421,7 @@ def ficha_libro(b):
     </div>
     <aside class="l-lado" aria-label="Dónde encontrarlo y ficha">
       <h2>Dónde encontrarlo</h2>
-      <a class="boton tinta" href="%(url)s" target="_blank" rel="noopener">Ver en %(tienda)s</a>
+      <a class="boton tinta" href="%(url)s" target="_blank" rel="noopener">Ver en %(tienda)s</a>%(amz)s
       <p class="menor">También puedes pedirlo en tu librería o en la biblioteca pública con el ISBN %(isbn)s.</p>
       <dl class="l-ficha">%(dl)s</dl>
     </aside>
@@ -431,9 +445,12 @@ def ficha_libro(b):
         'marca': MARCA, 'miga': M.miga([('biblioteca/', 'Biblioteca'), ('biblioteca/?tema=%s#catalogo' % tema['id'], esc(tema['c'])), (None, esc(b['t']))], '../../'),
         'tomo': tomo(b), 'h1cls': ' class="largo"' if len(b['t']) > 26 else '', 't': esc(b['t']), 'sub': sub, 'a': esc(b['a']), 'etqs': etqs,
         'para': esc(b['para']), 'texto': esc(b['texto']), 'avisos': avisos, 'url': esc(b['url']), 'tienda': esc(b['tienda']), 'isbn': b['isbn'], 'dl': dl,
+        'amz': ('\n      <a class="boton linea" href="%s" target="_blank" rel="noopener">Ver en Amazon</a>' % esc(b['amazon'])) if b.get('amazon') else '',
         'intro': esc(tema['intro']), 'vecinos': '\n'.join('      ' + tarjeta(x, '../', breve=True) for x in vecinos), 'tid': tema['id'], 'tn': esc(tema['n'])}
     ld = [{"@context": "https://schema.org", "@type": "Book", "name": b['t'], "author": {"@type": "Person", "name": b['a']}, "isbn": b['isbn'],
            "publisher": {"@type": "Organization", "name": b['ed']}, "inLanguage": "es", "url": "https://teots.org/biblioteca/%s/" % b['_slug']}]
+    if tiene_foto(b):
+        ld[0]['image'] = 'https://teots.org/biblioteca/portadas/%s.jpg' % b['isbn']
     pagina('biblioteca/%s/' % b['_slug'], '%s · %s | Biblioteca Teots' % (b['t'], b['a']), recorta('%s, de %s. %s' % (b['t'], b['a'], b['para'])),
            cuerpo, ld=ld, og_tipo='book', con_js=False)
 
